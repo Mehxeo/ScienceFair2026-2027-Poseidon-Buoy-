@@ -1,0 +1,7 @@
+Setting,Valid runs,Mean paired difference (J),Mean % vs baseline
+Best passive (standard bridge),,,
+Best passive (low-drop),,,
+"Active converter, point 1",,,
+"Active converter, point 2",,,
+"Active converter, point 3",,,
+Confidence intervals: compute with analyze_trials.py (bootstrap); this sheet is a quick check.,,,

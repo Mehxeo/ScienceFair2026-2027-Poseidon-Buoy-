@@ -1,0 +1,5 @@
+Result,
+Ke_motor (V per rad/s),
+Std. error,
+Note,"Speed = motor shaft speed. Use the hinge encoder speed x 18.4, or a tachometer."
+Motor speed (rad/s),Open-circuit voltage (V)

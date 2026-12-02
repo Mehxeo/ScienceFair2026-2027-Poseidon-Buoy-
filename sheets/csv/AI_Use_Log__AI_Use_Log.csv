@@ -1,0 +1,14 @@
+One row per AI session. Fill 'what we kept' and 'checked by' for the rows already here. Summarize this sheet for Form 2A.,,,,,,,,
+Date,Student,Tool,What we asked / task,What it produced,What we kept or changed,Checked by,Link to prompts/output,Category (for Form 2A)
+2026-11-19 00:00:00,,Claude (claude.ai),"Viability review of research blueprint; pilot simulation code (sim.py, tests, experiments)",Viability assessment doc; simulator + results,,,,Research + code
+2026-11-19 00:00:00,,Claude (claude.ai),Hardware research and priced parts list,BOM & budget sheet,,,,Hardware selection
+2026-11-19 00:00:00,,Claude (claude.ai),CAD model of the rig and build tutorial,"CAD files, 3D viewer, tutorial doc",,,,Design + documentation
+2026-11-20 00:00:00,,Claude (claude.ai),"Simulation plan: run counts, wave types, Claude Code brief","Simulation plan doc, CLAUDE.md",,,,Planning
+2026-11-22 00:00:00,,Claude (claude.ai),"Organized this Google Drive folder, templates and trackers",This folder,,,,Organization
+2026-11-26 00:00:00,,Claude (claude.ai),"Ocean simulation mode: buoy hydrodynamics (Capytaine), wave generator, pendulum-in-buoy model, 8 verification tests, pilot campaign","hydro.py, sea.py, ocean_sim.py, tests_ocean.py, ocean_campaign.py, results",,,,Research + code
+2026-11-27 00:00:00,,Claude (claude.ai),Judge visualizer built from simulation output,Ocean visualizer (HTML artifact),,,,Presentation tool
+2026-11-27 00:00:00,,Claude (claude.ai),"Single vs double comparison, paired statistics, frequency sweeps, regime map, rig replay/validation tools, audit of 2026 poster claims","Code v3, Findings + Audit doc, figures",,,,Research + code + review
+2026-11-27 00:00:00,,Claude (claude.ai),"Real-water test: buoy design study, logger firmware, field analysis code, field test guide","Code v4, Field Test Guide, firmware",,,,Design + code + documentation
+2026-11-28 00:00:00,,Claude (claude.ai),"Literature/novelty search, switching interface + campaign, updated Drive docs and sheets, Path to a Top Award doc","Code v5, updated folder",,,,Research + code + organization
+2026-11-28 00:00:00,,Claude (claude.ai),"Colab notebook + results database exporter (tidy tables, data dictionary, provenance)","Poseidon_Colab.ipynb, export_results.py, Poseidon Results Database sheet",,,,Code + data organization
+2026-11-28 00:00:00,,Claude (claude.ai),"Independent data review: overfitting check, seed variability, scaling vs theory, break-even rule, single vs double by sea state","science_review.py, review_* tabs in the results database",,,,"Data analysis (checks, not conclusions)"

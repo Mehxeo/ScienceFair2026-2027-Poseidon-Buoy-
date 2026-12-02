@@ -1,0 +1,21 @@
+Campaign,Run name,Date,Git commit,Params file,Sequences / seeds,# runs,Result file,Key number,Gate passed?,Notes
+Pilot,P1 resistor controllers,2026-11-19 00:00:00,pilot,placeholders,"dev 100-129, test 5000-5059",60,results/test_summary.json,"MPPT -22%, threshold -29%, COAST-lite -8%, oracle -6% vs best fixed",,Placeholder parameters | SUPERSEDED: bench-only pilot with placeholders
+Pilot,P2 within-swing switching,2026-11-19 00:00:00,pilot,placeholders,test 5000-5059,60,results/intracycle.json,+1.2% (CI +0.8 to +1.5),,SUPERSEDED: bench-only pilot with placeholders
+Pilot,P3 active converter,2026-11-19 00:00:00,pilot,placeholders,test 5000-5059,60,results/reactive.json,"+71% at 85% efficiency, 0.3 mW",,SUPERSEDED: bench-only pilot with placeholders
+Pilot,P4 break-even sensitivity,2026-11-19 00:00:00,pilot,placeholders,test 5000-5029,30,results/reactive_sensitivity.json,"+82% to -30% depending on efficiency, power, diode drop",,SUPERSEDED: bench-only pilot with placeholders
+S0,Verification,,,,,9,,,,Run after every change
+S1,Rig replica,,,,,360,,,,Gate 1
+S2,Passive map,,,,,2835,,,,
+S3,Main benchmark,,,,100 dev + 400 test,5000,,,,Run test once
+S4,Break-even map,,,,,2000,,,,Gate 2
+S5,Uncertainty,,,,,20000,,,,
+S6,Real-ocean check,,,,30 NDBC records,300,,,,
+Ocean,O0 ocean pilot (no steepness filter),2026-11-27 00:00:00,v2,placeholders,"dev 101-102, test 901-903",450,results/ocean_pilot_v0_unfiltered.json,Dominated by breaking seas,,SUPERSEDED (kept as methods correction)
+Ocean,"O1 active vs passive, double only",2026-11-27 00:00:00,v2,placeholders,25 states x 5 seeds,3000,results/ocean_pilot_v1_double_only.json,Active wins 20/25 states at 0.3 mW,,Superseded by O2
+Ocean,O2 single vs double x passive vs active,2026-11-27 00:00:00,v3,placeholders,25 states x 5 seeds,5125,results/ocean_pilot.json,Double/single 0.92 (0.85-0.96); active wins 20/25,,Current
+Bench,Frequency response up/down sweeps,2026-11-27 00:00:00,v3,placeholders,27 freqs x 2 dirs x 2 configs,148,results/freq_response.json,Both peak 0.80 Hz; widths 0.066 vs 0.082 Hz,,
+Bench,Regime map (when does the 2nd joint help),2026-11-27 00:00:00,v3,placeholders,7 levels x 6 seeds,84,results/regime_map.json,Double wins only at 6.4 m/s^2 RMS (whirling),,
+Field,Drum buoy design study,2026-11-27 00:00:00,v4,placeholders,15 states x 2 seeds x 3 designs,1500,results/buoy_design.json,3-36 mW in bay seas (draft 0.30 design),,
+Ocean,Switching interface vs fixed interfaces,2026-11-28 00:00:00,v5,placeholders,25 states x 5 seeds,4750,results/switching.json,see switching results doc,,
+Final,Final campaigns with MEASURED parameters,,,data/rig_params.json,--test-seeds 10 --T 600,,,,,"Run once, after Gate 1"
+,,,,,Total runs,,,,,

@@ -1,0 +1,28 @@
+"Updated Nov 27, 2026 (ocean model + field test). Edit owners and add your fair dates.",,,,,,
+Week of,Phase,Task,Owner,Where,Status,Notes
+2026-11-30 00:00:00,Decide,Both read 'Path to a Top Award' + 'Findings + Audit of 2026 Claims' with your sponsor; choose ONE primary question,Both + sponsor,00 / 03,,"Your decision, not AI's"
+2026-11-30 00:00:00,Decide,Check last year's code: was the single pendulum the same mass and length as the double? Write down what you find,Both,Old project files,,Explains the 3.47x
+2026-11-30 00:00:00,Forms,"Forms 1, 1A, 1B, 7 signed BEFORE new experiments; ask SRC about Form 3 for the motorized rig AND field work near water",Both + sponsor,01 Forms Checklist,,Form 1 date must precede start date on 1A
+2026-11-30 00:00:00,Plan,Write research plan incl. predictions and success criteria for rig + field tests (students only),Both,02 Research Plan,,Pre-register before data
+2026-12-07 00:00:00,Mentor,Email 3-5 labs/researchers for mentorship or wave-tank time (see Path to a Top Award),Both,00 Path to a Top Award,,Write the emails yourselves
+2026-12-07 00:00:00,Hardware,Order rig parts (A/B) + field buoy and logger parts (F),Student 2,04 BOM,,Verify every 'Estimate' price
+2026-12-07 00:00:00,Literature,Each student reads 4 papers from the Literature Tracker and writes the key finding in their own words,Both,02 Literature Tracker,,
+2026-12-14 00:00:00,Calibration,"Measure Rw, Ke, diode drop, friction, masses, lengths -> rig_params.json; re-run run_all.py",Both,04 Calibration Log,,Placeholders out
+2026-12-14 00:00:00,Hardware,Build rig drivetrain + pendulum + sensors (tutorial),Student 2,04 Build Tutorial,,
+2026-12-21 00:00:00,Hardware,Build drum buoy + logger; compile firmware in Arduino IDE; bench-test logger,Both,07 Field Test Guide,,Winter break
+2027-01-04 00:00:00,Validation,"GATE 1: rig validation (validate_rig.py): slope, CCC, Bland-Altman meet your pre-set criteria",Both,05 Rig Validation,,Don't continue until passed
+2027-01-04 00:00:00,Measure,Measure controller power (PPK2) and converter efficiency; update P_aux / eta; re-run campaigns,Both,03 Run Tracker,,Moves the break-even map
+2027-01-11 00:00:00,Field,"Pool: inclining test (GM), heave/pitch decay tests (damping), paddle waves",Both + supervisor,07 Field Test Guide,,GATE 2: hull model
+2027-01-18 00:00:00,Simulation,Final campaigns on Colab with measured parameters (--test-seeds 10 --T 600); run once,Student 1,03 Run Tracker,,Locked test set
+2027-01-25 00:00:00,Field,"Lake/dock sessions: ABAB blocks double vs single, passive vs active/switching",Both + supervisor,07 Field Test Guide,,Cold water: extra caution
+2027-02-01 00:00:00,Field,Chesapeake Bay / Potomac pier sessions near a CBIBS buoy (weather permitting),Both + supervisor,07 Field Test Guide,,"Form 3, permissions"
+2027-02-08 00:00:00,Analysis,field_analysis.py on every block; paired stats; GATE 3: do field results match predictions?,Both,05 Trial Log,,Headline result
+2027-02-15 00:00:00,Analysis,Figures + red-team review (prompt library J1-J3),Student 1,03 Prompt Library,,
+2027-02-22 00:00:00,Writing,Abstract + poster text + paper (students only),Both,06 Fair Prep,,No AI drafting
+2027-02-22 00:00:00,Admin,Form 2A (support + AI disclosure) with AI log summary,Both + sponsor,01 AI Use Log,,
+2027-03-01 00:00:00,Fair prep,Print poster; practice interviews (Judge Prep schedule),Both,06 Judge Prep,,
+,Fair,REGIONAL FAIR (enter your date),Both,,,"Must be on or before Apr 12, 2027"
+,Fair,"State fair, if your pathway needs it (enter date)",Both,,,
+2027-04-12 00:00:00,Fair,Last date any ISEF-affiliated fair can be held,,,,Society for Science
+,ISEF,"If qualified: more field data in spring seas, finalist paperwork, abstract rewrite",Both,,,
+2027-05-08 00:00:00,ISEF,"Regeneron ISEF 2027, Los Angeles (May 8-14)",Both,,,

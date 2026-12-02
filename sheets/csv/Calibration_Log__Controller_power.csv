@@ -1,0 +1,5 @@
+Mode,Average current (uA),Supply voltage (V),Power (mW),Duration (s),Notes
+Sleep only,,3.3,,300,
+Fixed load (no control),,3.3,,300,
+MPPT,,3.3,,300,
+Active converter loop,,3.3,,300,

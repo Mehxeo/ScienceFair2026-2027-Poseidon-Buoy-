@@ -1,0 +1,41 @@
+"Core budget, priority A (USD)",,,,,,,,,
+"Active converter, priority B (USD)",,,,,,,,,
+"Full budget, all priorities (USD)",,,,,,,,,
+Actually spent (USD),,,,,,,,,
+"Field buoy + logger, priority F (USD)",,,,,,,,,
+Item,Part / model,Priority,Qty,Unit price (USD),Line total (USD),Bought?,Actual cost (USD),Price source,Link / note
+Power monitor (bus + controller),TI INA228 breakout,A,2,14.95,,No,,SparkFun,https://www.sparkfun.com/sparkfun-current-sensor-ina228-qwiic.html
+Reference power meter,Nordic Power Profiler Kit II,A,1,89,,No,,Nordic list price,https://nordicsemi.com/News/2020/12/Power-Profiler-Kit-II
+Link angle sensors,AS5600 breakout + diametric magnet,A,2,5,,No,,Estimate,
+Base accelerometer,LIS3DH or ADXL345 breakout,A,1,8,,No,,Estimate,
+Data logger + wave-maker MCU,Raspberry Pi Pico 2,A,2,5.75,,No,,SparkFun,https://www.sparkfun.com/raspberry-pi-pico-2.html
+Load resistor bank,"5 W wirewound, 1-128 ohm (2 each)",A,1,15,,No,,Estimate,
+Load switches,AO3400 MOSFETs + gate resistors,A,10,0.8,,No,,Estimate,
+Rectifier,Schottky 1N5817 / SS34,A,10,0.5,,No,,Estimate,
+Generator step-up,"GT2 pulleys (2x 60T, 2x 14T)",A,1,20,,No,,Estimate,Buy after measuring Ke
+Wiring and protection,"Perfboard, terminals, fuses, TVS, e-stop",A,1,25,,No,,Estimate,
+Bearings,2x 608 flange + 2x 6 mm flange bearings,A,1,10,,No,,Estimate,Added with build tutorial
+Shafts,8 mm and 6 mm steel rod,A,1,6,,No,,Estimate,
+Belts,220 mm closed GT2 belt (110T),A,2,2.5,,No,,Estimate,
+Hardware,"M5 T-nuts, screws, corner brackets",A,1,6,,No,,Estimate,
+Bus capacitor + TVS,"2200 uF 25 V cap, 15 V TVS diode",B,1,3,,No,,Estimate,
+Low-power controller,STM32 NUCLEO-L031K6,B,1,12.71,,No,,TME,https://www.tme.eu/en/details/nucleo-l031k6/stm-development-kits/stmicroelectronics/
+H-bridge with current sense,DRV8874 / DRV8871 breakout,B,1,12,,No,,Estimate,
+Energy storage,"Supercapacitor 1-5 F, 5.5 V",B,2,4,,No,,Estimate,
+Harvesting PMIC (optional),TI BQ25570EVM-206,C,1,99,,No,,TI / distributors,
+Programmable slide (if needed),OpenBuilds V-Slot NEMA 23 belt actuator 500 mm,C,1,102.99,,No,,OpenBuilds,https://us.openbuilds.com/v-slot-nema-23-linear-actuator-belt-driven
+Stepper + driver,NEMA 23 + DM542-class driver + 24 V supply,C,1,70,,No,,Estimate,
+Field buoy hull,"Open-head 55-gal HDPE drum, bolt ring + gasket",F,1,90,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Keel,1 in steel pipe ~0.5 m + floor flange + backing plates,F,1,30,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Keel ballast,~62 kg steel/iron weight plates (used plates are cheaper),F,1,120,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Sealing + fasteners,"Marine sealant, stainless bolts, fender washers",F,1,25,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Mini pendulum + generator,"Arms, bearings, small DC motor/gearbox as generator (sized to fit drum)",F,1,35,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Logger MCU,Adafruit Feather ESP32-S3,F,1,17.5,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+SD + RTC,Adafruit Adalogger FeatherWing + CR1220 + 16 GB microSD,F,1,18,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Hinge IMU,Adafruit BNO085 9-DoF (STEMMA QT),F,1,25,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Load power sensor,Adafruit INA219 breakout,F,1,10,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Arm encoders,AS5600 + magnets (or reuse rig sensors),F,2,5,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Battery,"LiPo 2500 mAh, protected",F,1,15,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Electronics box,Small IP67 enclosure + cable glands + desiccant,F,1,18,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Tether + visibility,"30 m floating line, float, flag, carabiners",F,1,35,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)
+Safety,PFDs for everyone on the dock (borrow if possible),F,1,0,,No,,Estimate - verify before ordering,See Field Test Guide (folder 07)

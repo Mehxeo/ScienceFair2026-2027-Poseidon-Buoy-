@@ -1,0 +1,23 @@
+Updated Nov 27. Read every source yourself before citing it; check author lists on the paper itself. AI-generated citations are not allowed.,,,,,,
+Title / topic,Authors,Year,Link,Status,Key finding (in your words),Why it matters for us
+Pendulum Energy Harvesters: A Review (single + double pendulum harvesters),"Chen, Bao, Liu, Wu, Wang",2022,https://doi.org/10.3390/en15228674,To read,,Start here: map of the field
+"Numerical Modeling and Experimental Testing of a Pendulum Wave Energy Converter (PeWEC), PhD thesis",Pozzi,2018,https://iris.polito.it/handle/11583/2708896,To read,,Full-scale internal-pendulum WEC; active vs passive comparison
+Intuitive LTI energy-maximising control for multi-DoF WECs: the PeWEC case,"Carapellese, Pasta, Paduano, Faedo, Mattiazzo",2022,https://doi.org/10.1016/j.oceaneng.2022.111444,To read,,Control of a pendulum WEC (big-scale version of your question)
+"Double-pendulum kinetic energy harvester for oceanic drifters (IEEE; sea tests, 0.18 mW mean)",Carandell et al.,,https://core.ac.uk/download/288627637.pdf,To read,,Closest small-scale double-pendulum + sea data
+Contributions to the design of energy harvesting systems for autonomous sensors in low-power marine applications (PhD thesis),Carandell Widmer,2022,https://www.tdx.cat/bitstream/10803/674152/1/TMCW1de1.pdf,To read,,"Pendulum WECs for drifters, PMU/MPPT"
+Fast MPPT for a small pendulum-type WEC on oceanic drifters,Carandell et al.,2023,https://tethys-engineering.pnnl.gov/sites/default/files/publications/Carandell_2023.pdf,To read,,Power electronics for pendulum WECs
+Wave energy converter buoy for Arctic observations (pendulum transmission; 37 mW 10-min average at Hs 0.42 m),"Branch, McVey, Ticona Rollano, Cavagnaro, Turpin, et al. (PNNL)",2026,https://tethys-engineering.pnnl.gov/publications/wave-energy-converter-buoy-arctic-observations,To read,,Field benchmark for your drum buoy
+Arctic deployment of a self-powered drifting buoy with a pendulum-driven TENG,PNNL team,2026,https://www.pnnl.gov/publications/arctic-deployment-fully-integrated-self-powered-drifting-buoy-harvesting-wave-energy,To read,,Coupled buoy-pendulum simulation + motion simulator + sea
+Multi-directional extremely-low-frequency EM ocean wave harvester based on improved double pendulum,"Li, Qiu, Lan, Song",2023,https://doi.org/10.1063/9.0000505,To read,,Double-pendulum harvester design
+Double-mass pendulum energy harvester with tunable ultra-low frequency: an experimental study,"Cai, Dai, Zhu",2025,https://ideas.repec.org/a/eee/energy/v329y2025ics0360544225023801.html,To read,,Broadband/tuning claims for double-mass pendulums
+Development and experimental investigation of a pendulum-based WEC for met-ocean sensing,"Shalaby, Abd El-Latief, Paredes, Datla, Hajj (Stevens)",,https://zenodo.org/api/records/20517512/files/040..pdf/content,To read,,Possible mentor lab (Stevens Davidson Lab)
+"Ocean wave energy harvesting system (patent claiming double > single pendulum, same weight and arm length)",EP 4229292 A1 / US 12123389,2023,https://data.epo.org/gpi/EP4229292A1,To read,,The claim your fair test checks
+Input-powered energy harvesting interface circuits with zero standby power,see link,,https://www.researchgate.net/publication/224228299_Input-powered_energy_harvesting_interface_circuits_with_zero_standby_power,To read,,Prior art for sleep/wake interfaces (switching controller)
+Power supply switch circuit for intermittent energy harvesting (active/sleep modes),see link,2019,https://doi.org/10.3390/electronics8121446,To read,,Prior art for switching controller
+Optimized rectifier topologies for low-voltage electromagnetic energy harvesters,see link,,https://www.mdpi.com/1424-8220/26/6/1887,To read,,Active diode vs bridge rectifier at low voltage
+Double-pendulum harvester with BLDC generators and MPPT (simulation),Fronc et al.,2026,https://www.mdpi.com/2076-3417/16/4/2156,To read,,Simulation-only double pendulum + MPPT
+Capytaine: a Python-based linear potential flow solver,"Ancellin, Dias",2019,https://doi.org/10.21105/joss.01341,To read,,The BEM code you use: cite it
+"Find: JONSWAP spectrum origin (Hasselmann et al., 1973)",,,Search Google Scholar,To find,,Wave model
+"Find: Lin's concordance correlation coefficient (Lin, 1989) and Bland & Altman (1986)",,,Search Google Scholar,To find,,Validation statistics
+NOAA Chesapeake Bay Interpretive Buoy System (CBIBS) data,NOAA,,https://buoybay.noaa.gov/,To read,,Field-test wave reference
+"ISEF International Rules 2026-2027 (rules for all projects, Form 3)",Society for Science,2026,https://www.societyforscience.org/isef/international-rules/rules-for-all-projects/,To read,,"Rules, AI policy, risk assessment"

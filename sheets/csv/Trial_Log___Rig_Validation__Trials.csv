@@ -1,0 +1,2 @@
+Net = E_bus - E_controller. Baseline = best passive load on the SAME sequence. Never delete a row; mark invalid instead.,,,,,,,,,,,,,
+Run ID,Date,Sequence ID,Wave family,Setting / controller,Run order,E_bus (J),E_controller (J),Net (J),"Baseline net, same sequence (J)",Paired difference (J),Valid?,Data file,Notes

@@ -1,0 +1,14 @@
+Quantity,Sim name,Measured value,Unit,Uncertainty (+/-),Method,Date,Placeholder in sim
+Winding resistance,Rw,,ohm,,"Multimeter, 5 readings, shaft turned between",,4
+Generator constant (motor),Ke_motor,,V/(rad/s),,"Drill spin, slope of V vs speed",,0.038
+Gear ratio,N,18.4,,,"(60/14)^2, confirm by counting",,18.4
+Ke at hinge,Ke,,V/(rad/s),,Ke_motor x N,,0.76
+"Diode drop (bridge, 10 mA)",Vd,,V,,Bench supply through bridge,,0.5
+Upper mass,m1,,kg,,"Scale, 0.1 g",,0.35
+Lower mass,m2,,kg,,"Scale, 0.1 g",,0.25
+Upper link length,l1,,m,,"Calipers, hinge to hinge",,0.25
+Lower link length,l2,,m,,"Calipers, hinge to mass center",,0.2
+"Viscous friction, hinge 1",c1,,N m s/rad,,Free-decay fit,,0.004
+"Coulomb friction, hinge 1",tauc,,N m,,Free-decay fit,,0.004
+Controller power (avg),P_AUX,,mW,,"PPK2, 5 min per mode",,0.25
+Converter efficiency,ETA,,,,"INA228 both sides, 3 power levels",,0.85
