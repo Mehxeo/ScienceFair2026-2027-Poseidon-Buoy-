@@ -4,7 +4,7 @@ Support document (AI-assisted, Claude, Dec 1 2026). Sizes come from the measured
 
 ## The short answer
 
-About **83,000 individual simulation runs** in the final campaign (roughly 11 CPU-hours), split into experiments sized for the precision each question actually needs. One command runs everything with all the safety steps:
+About **100,000 individual simulation runs** in the final campaign (roughly 14 CPU-hours), split into experiments sized for the precision each question needs. (The statistical minimum for the precision target was ~83,000; the students chose 100,000, and the extra runs went to the main ocean and switching campaigns, where they tighten the absolute power numbers.) One command runs everything with all the safety steps:
 
 ```bash
 cd sim
@@ -20,21 +20,21 @@ Judges ask: *why that many?* The right answer is a precision target.
 | Double vs single, same waves (a ratio) | SD of the log-ratio = 0.002 | The comparison is already precise to ~1% with 3 records per sea state. Paired design: both arms see identical waves, so the wave luck cancels. |
 | Absolute power of one configuration | ~13% (active), ~35% (passive, near the diode threshold) | Needs many records to pin down. ±10% at 95% confidence needs ~23 records of 300 s or ~12 of 600 s per sea state; ±5% needs ~46 of 600 s. |
 
-So more runs barely change the **conclusions** (the comparisons). They make the **absolute power numbers** tighter. The plan below targets about ±8% on absolute active power per sea state (20 records × 600 s), and adds an uncertainty analysis, which matters more than raw run count.
+So more runs barely change the **conclusions** (the comparisons). They make the **absolute power numbers** tighter. The plan below gives about ±6.5% (95% CI) on absolute active power per sea state (30 records × 600 s), and adds an uncertainty analysis, which matters more than raw run count. Precision grows only with the square root of the number of runs: going from 20 to 30 records per state improves ±8% to ±6.5%.
 
 ## The final campaign
 
 | Experiment | Question | Size | Individual runs | CPU-hours (est.) |
 |---|---|---|---|---|
-| ocean_campaign | H1–H5 on 25 sea states | 5 dev + 20 test seeds per state, 600 s each, 41 configurations | 25,625 | 4.4 |
-| switching_campaign | Switching vs fixed interfaces | 5 dev + 10 test seeds, 600 s, 38 configurations | 14,250 | 2.5 |
+| ocean_campaign | H1–H5 on 25 sea states | 5 dev + 30 test seeds per state, 600 s each, 41 configurations | 35,875 | 6.2 |
+| switching_campaign | Switching vs fixed interfaces | 5 dev + 15 test seeds, 600 s, 38 configurations | 19,000 | 3.3 |
 | uncertainty | Do H1–H4 survive measurement error in the hardware numbers? | 200 parameter draws × 50 dev records × 4 configurations (dev seeds only) | 40,000 | 3.4 |
-| regime_map | When does the second joint help? | 7 levels × 20 seeds × 2 configurations | 280 | <0.1 |
-| buoy_design | Drum buoy expected power and motion | 3 designs × ~7 sea states × 5 seeds | ~2,600 | 0.3 |
+| regime_map | When does the second joint help? | 7 levels × 30 seeds × 2 configurations | 420 | <0.1 |
+| buoy_design | Drum buoy expected power and motion | 3 designs × 21 sea-state cases × 8 seeds × 20 settings | ~3,400 | 0.5 |
 | freq_response | Resonance, up/down sweeps | 27 frequencies × 2 directions × 2 configurations + ocean | ~150 | 0.2 |
-| **Total** | | | **~83,000** | **~11** |
+| **Total** | | | **~99,000** | **~14** |
 
-Wall-clock time ≈ CPU-hours ÷ cores: about 1.5 h on 8 cores, 3 h on 4, 6 h on 2 (Colab's free CPU). Check the cores with `nproc`.
+Wall-clock time ≈ CPU-hours ÷ cores: about 2 h on 8 cores, 3.5 h on 4, 7 h on 2 (Colab's free CPU). Check the cores with `nproc`.
 
 Why these choices:
 - **Dev seeds 2 → 5:** the one resistor/damping setting is tuned on more varied waves, so it's less likely to suit only the dev records. The pilot showed no overfitting (the frozen setting was also best on test in 4/4 cases); more dev seeds make that stronger.
@@ -56,4 +56,4 @@ Refuses `final` while hardware numbers are placeholders → runs all 42 checks (
 
 > Read CLAUDE.md, sim/AGENT_BRIEF.md and sim/FINAL_RUN_PLAN.md. Then from sim/: run `nproc`, install requirements, and run `python3 run_plan.py --stage pilot` (or `--stage final` if data/rig_params.json exists). When it finishes, do AGENT_BRIEF step 7 (compare with the archived results and explain every change over 5%), then give me the section 10 report. Commit the results and push. Do not change any code or settings without asking me first.
 
-If a cloud session might stop before ~11 CPU-hours finish, run the experiments one at a time (the commands are in `run_plan.py` PLANS["final"]) and commit after each one.
+If a cloud session might stop before ~14 CPU-hours finish, run the experiments one at a time (the commands are in `run_plan.py` PLANS["final"]) and commit after each one.

@@ -2,7 +2,7 @@
 One command for a complete, documented simulation campaign.
 
   python3 run_plan.py --stage pilot     # current sizes (~1 h on 2 cores): rehearsal on placeholder numbers
-  python3 run_plan.py --stage final     # the real campaign (~9-10 CPU-hours; ~1.5 h on 8 cores)
+  python3 run_plan.py --stage final     # the real campaign (~100k runs, ~14 CPU-hours; ~2 h on 8 cores)
   python3 run_plan.py --stage smoke     # tiny sizes, checks the pipeline end to end (~10 min)
 
 What it always does, in order (AGENT_BRIEF section 3):
@@ -32,11 +32,11 @@ PLANS = {
         ("uncertainty", "uncertainty.py --draws 50 --dev-seeds 2 --T 300", ["results/uncertainty.json"]),
     ],
     "final": [
-        ("ocean_campaign", "ocean_campaign.py --dev-seeds 5 --test-seeds 20 --T 600", ["results/ocean_pilot.json"]),
-        ("switching_campaign", "switching_campaign.py --dev-seeds 5 --test-seeds 10 --T 600", ["results/switching.json"]),
+        ("ocean_campaign", "ocean_campaign.py --dev-seeds 5 --test-seeds 30 --T 600", ["results/ocean_pilot.json"]),
+        ("switching_campaign", "switching_campaign.py --dev-seeds 5 --test-seeds 15 --T 600", ["results/switching.json"]),
         ("freq_response", "freq_response.py", ["results/freq_response.json"]),
-        ("regime_map", "regime_map.py --seeds 20", ["results/regime_map.json"]),
-        ("buoy_design", "buoy_design.py --seeds 5", ["results/buoy_design.json"]),
+        ("regime_map", "regime_map.py --seeds 30", ["results/regime_map.json"]),
+        ("buoy_design", "buoy_design.py --seeds 8", ["results/buoy_design.json"]),
         ("uncertainty", "uncertainty.py --draws 200 --dev-seeds 2 --T 300", ["results/uncertainty.json"]),
     ],
 }

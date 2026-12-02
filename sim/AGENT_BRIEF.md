@@ -109,7 +109,7 @@ Times are for 2 CPU cores; scale roughly with 1/cores. "Records" = sea states x 
 
 | Command | Answers | Expected output | Time (2 cores) |
 |---|---|---|---|
-| `python3 run_plan.py --stage pilot / final / smoke` | Runs a whole documented campaign with checks, archive, database and manifest (see FINAL_RUN_PLAN.md). Preferred way to run anything big. | results/run_manifest_<stage>.json | pilot ~1 h, final ~11 CPU-h |
+| `python3 run_plan.py --stage pilot / final / smoke` | Runs a whole documented campaign with checks, archive, database and manifest (see FINAL_RUN_PLAN.md). Preferred way to run anything big. | results/run_manifest_<stage>.json | pilot ~1 h, final ~100k runs, ~14 CPU-h |
 | `python3 run_all.py --quick` | Is the code still correct? | 42 [PASS] | 2-10 min |
 | `python3 ocean_campaign.py` | H1-H5 on 25 ocean sea states (35 minus 10 too steep), dev seeds 101-102, test 901-903, 300 s | results/ocean_pilot.json/.csv, ocean_raw_runs.json (50 dev + 75 test records) | ~10 min |
 | `python3 ocean_campaign.py --test-seeds 10 --T 600` | FINAL locked campaign. Run ONCE, only after the rig parameters are measured and the students say "final" | same files; 250 test records | ~2 h |
