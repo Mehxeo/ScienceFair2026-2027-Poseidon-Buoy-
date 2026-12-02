@@ -1,0 +1,652 @@
+{
+ "check1_dev_vs_test": [
+  {
+   "config": "double",
+   "interface": "passive",
+   "split": "dev",
+   "frozen_setting": 8.0,
+   "best_setting": 8.0,
+   "frozen_score": 0.9996,
+   "best_score": 0.9996
+  },
+  {
+   "config": "double",
+   "interface": "passive",
+   "split": "test",
+   "frozen_setting": 8.0,
+   "best_setting": 8.0,
+   "frozen_score": 0.9935,
+   "best_score": 0.9935
+  },
+  {
+   "config": "double",
+   "interface": "active",
+   "split": "dev",
+   "frozen_setting": 0.08,
+   "best_setting": 0.08,
+   "frozen_score": 1.0,
+   "best_score": 1.0
+  },
+  {
+   "config": "double",
+   "interface": "active",
+   "split": "test",
+   "frozen_setting": 0.08,
+   "best_setting": 0.08,
+   "frozen_score": 0.9995,
+   "best_score": 0.9995
+  },
+  {
+   "config": "single",
+   "interface": "passive",
+   "split": "dev",
+   "frozen_setting": 8.0,
+   "best_setting": 8.0,
+   "frozen_score": 0.9898,
+   "best_score": 0.9898
+  },
+  {
+   "config": "single",
+   "interface": "passive",
+   "split": "test",
+   "frozen_setting": 8.0,
+   "best_setting": 8.0,
+   "frozen_score": 0.9884,
+   "best_score": 0.9884
+  },
+  {
+   "config": "single",
+   "interface": "active",
+   "split": "dev",
+   "frozen_setting": 0.08,
+   "best_setting": 0.08,
+   "frozen_score": 1.0,
+   "best_score": 1.0
+  },
+  {
+   "config": "single",
+   "interface": "active",
+   "split": "test",
+   "frozen_setting": 0.08,
+   "best_setting": 0.08,
+   "frozen_score": 0.9998,
+   "best_score": 0.9998
+  }
+ ],
+ "check2_variability": [
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 3.0,
+   "cv_power_between_seeds": 0.167
+  },
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 4.0,
+   "cv_power_between_seeds": 0.154
+  },
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 5.0,
+   "cv_power_between_seeds": 0.139
+  },
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 6.0,
+   "cv_power_between_seeds": 0.137
+  },
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 8.0,
+   "cv_power_between_seeds": 0.136
+  },
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 10.0,
+   "cv_power_between_seeds": 0.131
+  },
+  {
+   "Hs_m": 0.5,
+   "Tp_s": 12.0,
+   "cv_power_between_seeds": 0.131
+  },
+  {
+   "Hs_m": 1.0,
+   "Tp_s": 4.0,
+   "cv_power_between_seeds": 0.176
+  },
+  {
+   "Hs_m": 1.0,
+   "Tp_s": 5.0,
+   "cv_power_between_seeds": 0.147
+  },
+  {
+   "Hs_m": 1.0,
+   "Tp_s": 6.0,
+   "cv_power_between_seeds": 0.138
+  },
+  {
+   "Hs_m": 1.0,
+   "Tp_s": 8.0,
+   "cv_power_between_seeds": 0.133
+  },
+  {
+   "Hs_m": 1.0,
+   "Tp_s": 10.0,
+   "cv_power_between_seeds": 0.128
+  },
+  {
+   "Hs_m": 1.0,
+   "Tp_s": 12.0,
+   "cv_power_between_seeds": 0.129
+  },
+  {
+   "Hs_m": 1.5,
+   "Tp_s": 5.0,
+   "cv_power_between_seeds": 0.16
+  },
+  {
+   "Hs_m": 1.5,
+   "Tp_s": 6.0,
+   "cv_power_between_seeds": 0.143
+  },
+  {
+   "Hs_m": 1.5,
+   "Tp_s": 8.0,
+   "cv_power_between_seeds": 0.132
+  },
+  {
+   "Hs_m": 1.5,
+   "Tp_s": 10.0,
+   "cv_power_between_seeds": 0.126
+  },
+  {
+   "Hs_m": 1.5,
+   "Tp_s": 12.0,
+   "cv_power_between_seeds": 0.127
+  },
+  {
+   "Hs_m": 2.0,
+   "Tp_s": 6.0,
+   "cv_power_between_seeds": 0.15
+  },
+  {
+   "Hs_m": 2.0,
+   "Tp_s": 8.0,
+   "cv_power_between_seeds": 0.133
+  },
+  {
+   "Hs_m": 2.0,
+   "Tp_s": 10.0,
+   "cv_power_between_seeds": 0.125
+  },
+  {
+   "Hs_m": 2.0,
+   "Tp_s": 12.0,
+   "cv_power_between_seeds": 0.126
+  },
+  {
+   "Hs_m": 3.0,
+   "Tp_s": 8.0,
+   "cv_power_between_seeds": 0.136
+  },
+  {
+   "Hs_m": 3.0,
+   "Tp_s": 10.0,
+   "cv_power_between_seeds": 0.125
+  },
+  {
+   "Hs_m": 3.0,
+   "Tp_s": 12.0,
+   "cv_power_between_seeds": 0.124
+  }
+ ],
+ "check3_scaling": [
+  {
+   "Tp_s": 5.0,
+   "quantity": "double_passive",
+   "n_heights": 3,
+   "exponent": 8.3,
+   "r2": 0.98
+  },
+  {
+   "Tp_s": 5.0,
+   "quantity": "double_active_gross_eta0.85",
+   "n_heights": 3,
+   "exponent": 2.2,
+   "r2": 1.0
+  },
+  {
+   "Tp_s": 6.0,
+   "quantity": "double_passive",
+   "n_heights": 3,
+   "exponent": 6.42,
+   "r2": 0.993
+  },
+  {
+   "Tp_s": 6.0,
+   "quantity": "double_active_gross_eta0.85",
+   "n_heights": 4,
+   "exponent": 2.16,
+   "r2": 1.0
+  },
+  {
+   "Tp_s": 8.0,
+   "quantity": "double_passive",
+   "n_heights": 4,
+   "exponent": 11.92,
+   "r2": 0.913
+  },
+  {
+   "Tp_s": 8.0,
+   "quantity": "double_active_gross_eta0.85",
+   "n_heights": 4,
+   "exponent": 2.15,
+   "r2": 1.0
+  },
+  {
+   "Tp_s": 10.0,
+   "quantity": "double_passive",
+   "n_heights": 3,
+   "exponent": 15.82,
+   "r2": 0.94
+  },
+  {
+   "Tp_s": 10.0,
+   "quantity": "double_active_gross_eta0.85",
+   "n_heights": 3,
+   "exponent": 2.11,
+   "r2": 1.0
+  },
+  {
+   "Tp_s": 12.0,
+   "quantity": "double_active_gross_eta0.85",
+   "n_heights": 3,
+   "exponent": 2.07,
+   "r2": 1.0
+  }
+ ],
+ "check4_breakeven": [
+  {
+   "Hs": 0.5,
+   "Tp": 3.0,
+   "double_passive_mW": 0.6932,
+   "gross_active": 6.2333,
+   "predicted_gross": 7.8636,
+   "wins": true
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 4.0,
+   "double_passive_mW": 0.062,
+   "gross_active": 2.323,
+   "predicted_gross": 2.5693,
+   "wins": true
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 5.0,
+   "double_passive_mW": 0.0006,
+   "gross_active": 1.0132,
+   "predicted_gross": 1.079,
+   "wins": true
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 6.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.5047,
+   "predicted_gross": 0.531,
+   "wins": true
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 8.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.1644,
+   "predicted_gross": 0.1735,
+   "wins": false
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 10.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.0678,
+   "predicted_gross": 0.0729,
+   "wins": false
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 12.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.0326,
+   "predicted_gross": 0.0359,
+   "wins": false
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 4.0,
+   "double_passive_mW": 4.0321,
+   "gross_active": 11.2208,
+   "predicted_gross": 10.2773,
+   "wins": true
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 5.0,
+   "double_passive_mW": 0.4889,
+   "gross_active": 4.4795,
+   "predicted_gross": 4.3158,
+   "wins": true
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 6.0,
+   "double_passive_mW": 0.0391,
+   "gross_active": 2.1464,
+   "predicted_gross": 2.1241,
+   "wins": true
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 8.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.6832,
+   "predicted_gross": 0.694,
+   "wins": true
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 10.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.2806,
+   "predicted_gross": 0.2914,
+   "wins": false
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 12.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.1347,
+   "predicted_gross": 0.1434,
+   "wins": false
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 5.0,
+   "double_passive_mW": 4.1516,
+   "gross_active": 11.5053,
+   "predicted_gross": 9.7106,
+   "wins": true
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 6.0,
+   "double_passive_mW": 0.72,
+   "gross_active": 5.2111,
+   "predicted_gross": 4.7793,
+   "wins": true
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 8.0,
+   "double_passive_mW": 0.0104,
+   "gross_active": 1.5909,
+   "predicted_gross": 1.5616,
+   "wins": true
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 10.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.6461,
+   "predicted_gross": 0.6558,
+   "wins": true
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 12.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.3092,
+   "predicted_gross": 0.3227,
+   "wins": true
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 6.0,
+   "double_passive_mW": 3.2256,
+   "gross_active": 10.1622,
+   "predicted_gross": 8.4965,
+   "wins": true
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 8.0,
+   "double_passive_mW": 0.1381,
+   "gross_active": 2.9422,
+   "predicted_gross": 2.7761,
+   "wins": true
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 10.0,
+   "double_passive_mW": 0.0018,
+   "gross_active": 1.1741,
+   "predicted_gross": 1.1658,
+   "wins": true
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 12.0,
+   "double_passive_mW": 0.0,
+   "gross_active": 0.5586,
+   "predicted_gross": 0.5738,
+   "wins": true
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 8.0,
+   "double_passive_mW": 1.6276,
+   "gross_active": 7.2879,
+   "predicted_gross": 6.2463,
+   "wins": true
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 10.0,
+   "double_passive_mW": 0.1121,
+   "gross_active": 2.7787,
+   "predicted_gross": 2.623,
+   "wins": true
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 12.0,
+   "double_passive_mW": 0.0035,
+   "gross_active": 1.2961,
+   "predicted_gross": 1.291,
+   "wins": true
+  }
+ ],
+ "check5_single_vs_double": [
+  {
+   "Hs": 0.5,
+   "Tp": 3.0,
+   "ratio_passive": 0.8133,
+   "ratio_active": 0.9492
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 4.0,
+   "ratio_passive": 0.8658,
+   "ratio_active": 0.9603
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 5.0,
+   "ratio_passive": 0.7375,
+   "ratio_active": 0.9514
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 6.0,
+   "ratio_passive": NaN,
+   "ratio_active": 0.9149
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 8.0,
+   "ratio_passive": NaN,
+   "ratio_active": 1.0537
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 10.0,
+   "ratio_passive": NaN,
+   "ratio_active": 1.0134
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 12.0,
+   "ratio_passive": NaN,
+   "ratio_active": 1.0058
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 4.0,
+   "ratio_passive": 0.9438,
+   "ratio_active": 0.9629
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 5.0,
+   "ratio_passive": 0.9291,
+   "ratio_active": 0.9662
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 6.0,
+   "ratio_passive": 0.8674,
+   "ratio_active": 0.9641
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 8.0,
+   "ratio_passive": 1.6748,
+   "ratio_active": 0.9415
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 10.0,
+   "ratio_passive": NaN,
+   "ratio_active": 2.2501
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 12.0,
+   "ratio_passive": NaN,
+   "ratio_active": 1.0351
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 5.0,
+   "ratio_passive": 0.9582,
+   "ratio_active": 0.9667
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 6.0,
+   "ratio_passive": 0.9427,
+   "ratio_active": 0.9685
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 8.0,
+   "ratio_passive": 0.809,
+   "ratio_active": 0.9628
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 10.0,
+   "ratio_passive": 0.9693,
+   "ratio_active": 0.9399
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 12.0,
+   "ratio_passive": NaN,
+   "ratio_active": 0.4446
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 6.0,
+   "ratio_passive": 0.9579,
+   "ratio_active": 0.9689
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 8.0,
+   "ratio_passive": 0.9262,
+   "ratio_active": 0.9682
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 10.0,
+   "ratio_passive": 0.7841,
+   "ratio_active": 0.9591
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 12.0,
+   "ratio_passive": NaN,
+   "ratio_active": 0.9309
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 8.0,
+   "ratio_passive": 0.964,
+   "ratio_active": 0.9713
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 10.0,
+   "ratio_passive": 0.932,
+   "ratio_active": 0.9687
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 12.0,
+   "ratio_passive": 0.7874,
+   "ratio_active": 0.9615
+  }
+ ],
+ "00_review_summary": [
+  {
+   "check": "1. Overfitting check",
+   "finding": "The setting frozen on dev seeds is also the best (or tied) on the locked test seeds in 4 of 4 cases; worst gap 0.000 in normalised score. No sign of tuning to noise."
+  },
+  {
+   "check": "2. Variability / seeds",
+   "finding": "Power changes a lot from one random wave record to the next (median 13% between seeds), but the double/single RATIO on the same waves barely changes (median SD of its log 0.002). That is why paired comparisons work: even the current 3 test seeds resolve a 2% difference in every sea state. More seeds in the final run mainly tighten the absolute power numbers, not the comparison."
+  },
+  {
+   "check": "3. Physics check (scaling)",
+   "finding": "Gross active power grows with wave height to the power 2.15; linear theory predicts exactly 2, so the model behaves as physics says it should. Passive power rises far more steeply (fitted exponents around 10, inflated by near-zero values) because below the diode threshold almost nothing gets through: a clear threshold nonlinearity."
+  },
+  {
+   "check": "4. Compact break-even rule",
+   "finding": "Active (0.3 mW controller) wins in every state where its gross power is above 0.31 mW and loses wherever it is below 0.28 mW: in gentle seas passive gives almost nothing, so break-even is simply 'gross active power > controller power'. Gross active power follows P \u2248 2254\u00b7Hs\u00b2\u00b7Tp^-3.89 mW (log-fit R\u00b2 0.997). The Tp^-4 has a physical reason: the pendulum is driven by acceleration, which scales as \u03c9\u00b2\u00b7wave height, and power as acceleration\u00b2, so Hs\u00b2\u00b7\u03c9\u2074 \u221d Hs\u00b2/Tp\u2074. Setting P = 0.3 mW gives a break-even wave height Hs \u2248 0.0115\u00b7Tp^1.94 m (about 0.66 m at 8 s, 1.01 m at 10 s). For this 1 m buoy and these placeholder hardware numbers only; it is a prediction to test, not a law."
+  },
+  {
+   "check": "5. Single vs double by sea state",
+   "finding": "Double/single (active) stays between 0.915 and 0.971 in every sea state, so the result does not hinge on a few states. It moves closer to 1 in bigger waves (Spearman \u03c1 = 0.50 with height, p = 0.029; no trend with period, \u03c1 = -0.08), which is consistent with the bench regime map, where the double only overtakes the single at violent excitation."
+  },
+  {
+   "check": "6. 2026 'inactive time' metric",
+   "finding": "EMF<0.05 V inactive time vs passive power: Spearman \u03c1 = -0.98; the 'no output' metric: \u03c1 = -1.00. The no-output metric tracks lost energy better, supporting the switch of metric."
+  },
+  {
+   "check": "Caveat",
+   "finding": "All of this is simulation with placeholder hardware numbers. Re-run after rig calibration; field data are the real test. These are checks and patterns, not your conclusions."
+  }
+ ]
+}

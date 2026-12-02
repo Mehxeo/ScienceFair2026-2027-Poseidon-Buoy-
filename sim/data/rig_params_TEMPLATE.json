@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to data/rig_params.json and fill in MEASURED values only. Delete any line you have not measured (the placeholder is then used). Names must match exactly.",
+  "_measured_on": "YYYY-MM-DD",
+  "m1": {"value": 0.0, "sd": 0.0, "unit": "kg", "how": "kitchen scale, upper-arm mass lumped at its end"},
+  "m2": {"value": 0.0, "sd": 0.0, "unit": "kg", "how": ""},
+  "l1": {"value": 0.0, "sd": 0.0, "unit": "m", "how": "hinge to centre of mass of mass 1"},
+  "l2": {"value": 0.0, "sd": 0.0, "unit": "m", "how": ""},
+  "N": {"value": 0.0, "sd": 0.0, "unit": "-", "how": "pulley tooth ratio"},
+  "Ke_motor": {"value": 0.0, "sd": 0.0, "unit": "V/(rad/s)", "how": "spin motor at known speed, measure open-circuit voltage"},
+  "Jrotor": {"value": 0.0, "sd": 0.0, "unit": "kg m^2", "how": "datasheet or spin-down test"},
+  "Rw": {"value": 0.0, "sd": 0.0, "unit": "ohm", "how": "multimeter across motor terminals, several shaft positions"},
+  "Vd": {"value": 0.0, "sd": 0.0, "unit": "V", "how": "bridge drop at typical current"},
+  "c1": {"value": 0.0, "sd": 0.0, "unit": "N m s/rad", "how": "free-swing decay fit (calibration log)"},
+  "c2": {"value": 0.0, "sd": 0.0, "unit": "N m s/rad", "how": ""},
+  "tauc": {"value": 0.0, "sd": 0.0, "unit": "N m", "how": "decay fit (linear part of amplitude decay)"}
+}

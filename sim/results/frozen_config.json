@@ -1,0 +1,45 @@
+{
+ "FIXED": {
+  "policy": 0,
+  "r0": 4,
+  "params": null
+ },
+ "MPPT": {
+  "policy": 1,
+  "r0": 4,
+  "params": [
+   8.0,
+   0,
+   0
+  ]
+ },
+ "THR": {
+  "policy": 2,
+  "r0": 4,
+  "params": [
+   0.3,
+   0.8,
+   5.0
+  ]
+ },
+ "SCHED": {
+  "policy": 3,
+  "r0": 4,
+  "params": [
+   0.0,
+   2.0,
+   0
+  ]
+ },
+ "ORACLE": {
+  "policy": 4,
+  "r0": 4,
+  "params": null
+ },
+ "choices": {
+  "MPPT": "MPPT_p8.0",
+  "THR": "THR_0.3_0.8",
+  "SCHED": "SCHED_m0.0_d2.0"
+ },
+ "fixed_R": 16.0
+}

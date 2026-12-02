@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poseidon Control: Ocean Simulation Visualizer</title>
+<style>
+  :root { --bg:#0b1622; --panel:#122233; --ink:#e8eef4; --muted:#9fb3c8; --pass:#f2a541; --act:#4fd1a5; --line:#24384d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  header { padding:18px 24px 6px; }
+  h1 { font-size:22px; margin:0 0 4px; font-weight:650; letter-spacing:.2px; }
+  .sub { color:var(--muted); font-size:14px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:10px 24px; }
+  select, button { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:7px 12px; font:inherit; cursor:pointer; }
+  button:hover, select:hover { border-color:#3b5a78; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; padding:6px 24px; }
+  @media (max-width:900px){ .grid { grid-template-columns:1fr; } }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .card h2 { font-size:15px; margin:0; padding:10px 14px; display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--line); }
+  .tag { font-size:12px; color:var(--muted); font-weight:400; }
+  canvas { display:block; width:100%; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); }
+  .stat { background:var(--panel); padding:8px 12px; }
+  .stat b { display:block; font-size:20px; font-variant-numeric:tabular-nums; }
+  .stat span { font-size:12px; color:var(--muted); }
+  .wide { padding:6px 24px; }
+  .note { color:var(--muted); font-size:13px; padding:8px 24px 24px; max-width:1100px; }
+  .note b { color:var(--ink); }
+  .pass { color:var(--pass); } .act { color:var(--act); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Double-Pendulum Wave Energy Harvester in a Floating Buoy</h1>
+  <div class="sub">Same waves, same buoy, same pendulum: only the generator interface differs. Every frame is real simulation output (not hand-animated).</div>
+</header>
+<div class="controls">
+  <label>Sea state <select id="preset"></select></label>
+  <button id="play">Pause</button>
+  <label>Speed <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+  <button id="restart">Restart</button>
+  <span class="sub" id="clock"></span>
+</div>
+<div class="grid">
+  <div class="card"><h2><span class="pass">Passive interface</span><span class="tag" id="ptag"></span></h2>
+    <canvas id="cp" height="380"></canvas>
+    <div class="stats"><div class="stat"><b id="pE">0</b><span>energy harvested (mJ)</span></div>
+      <div class="stat"><b id="pP">0</b><span>avg power so far (mW)</span></div>
+      <div class="stat"><b id="pA">0</b><span>upper-arm angle (°)</span></div></div></div>
+  <div class="card"><h2><span class="act">Active converter</span><span class="tag" id="atag"></span></h2>
+    <canvas id="ca" height="380"></canvas>
+    <div class="stats"><div class="stat"><b id="aE">0</b><span>net energy, after controller cost (mJ)</span></div>
+      <div class="stat"><b id="aP">0</b><span>avg net power so far (mW)</span></div>
+      <div class="stat"><b id="aA">0</b><span>upper-arm angle (°)</span></div></div></div>
+</div>
+<div class="wide"><div class="card"><h2><span>Cumulative energy: <span class="pass">passive</span> vs <span class="act">active (net)</span></span><span class="tag" id="gain"></span></h2>
+  <canvas id="ce" height="200"></canvas></div></div>
+<div class="note">
+  <b>What you are seeing.</b> A 1 m diameter sensor buoy floats in irregular waves generated from a JONSWAP spectrum. Buoy surge, heave and pitch come from a boundary-element (BEM) hydrodynamic model (Capytaine). The double pendulum hangs from a hinge inside the buoy; its motion is solved from its equations of motion with the buoy's real hinge accelerations as input. The generator converts relative rotation between the upper arm and the buoy into electricity.
+  <br><br><b>Model assumptions (state these to judges).</b> Linear wave theory and linear buoy response, with added viscous damping in heave and pitch; one-way coupling (pendulum forces are under 1% of buoy weight); 2-D motion in the wave direction only; converter efficiency and controller power are assumed values until measured on the bench rig. Wave surface and buoy are drawn to scale; the pendulum is also to scale.
+  <span id="params"></span>
+</div>
+<script>
+const DATA = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const G = 9.81;
+let P = null, k = null, frame = 0, playing = true, speed = 1, acc = 0, last = performance.now();
+DATA.presets.forEach((p, i) => { const o = document.createElement('option'); o.value = i; o.textContent = p.name; $('preset').appendChild(o); });
+const M = DATA.meta;
+$('ptag').textContent = `diode bridge + ${M.R} Ω load`;
+$('atag').textContent = `η = ${M.eta}, controller ${M.aux_mW} mW`;
+$('params').textContent = ` Settings shown were chosen on separate development wave records and frozen before testing.`;
+function load(i) { P = DATA.presets[i]; k = P.waves.w.map(w => w * w / G); frame = 0; acc = 0; drawEnergyAxes(); }
+$('preset').onchange = e => load(+e.target.value);
+$('play').onclick = () => { playing = !playing; $('play').textContent = playing ? 'Pause' : 'Play'; };
+$('speed').onchange = e => speed = +e.target.value;
+$('restart').onclick = () => { frame = 0; acc = 0; };
+
+function fit(c) { const r = devicePixelRatio || 1, w = c.clientWidth, h = +c.getAttribute('height'); if (c.width !== w * r) { c.width = w * r; c.height = h * r; } const x = c.getContext('2d'); x.setTransform(r, 0, 0, r, 0, 0); return [x, w, h]; }
+function eta(x, t) { let s = 0; const W = P.waves.w, A = P.waves.a, PH = P.waves.ph; for (let j = 0; j < W.length; j++) s += A[j] * Math.cos(k[j] * x - W[j] * t + PH[j]); return s; }
+
+function drawScene(c, side) {
+  const [x, w, h] = fit(c); const s = Math.min(w / 6.5, 95);     // pixels per metre
+  const cx = w / 2, cy = h * 0.5; const t = P.t0 + frame / M.fps;
+  const sg = P.surge[frame], hv = P.heave[frame], pt = P.pitch[frame];
+  const th1 = (side === 'p' ? P.p_th1 : P.a_th1)[frame], th2 = (side === 'p' ? P.p_th2 : P.a_th2)[frame];
+  // sky + water
+  x.fillStyle = '#0f2233'; x.fillRect(0, 0, w, h);
+  x.beginPath(); x.moveTo(0, h);
+  for (let px = 0; px <= w; px += 4) { const X = (px - cx) / s + sg; x.lineTo(px, cy - eta(X, t) * s); }
+  x.lineTo(w, h); x.closePath();
+  const gr = x.createLinearGradient(0, cy - 60, 0, h); gr.addColorStop(0, '#1f6f9a'); gr.addColorStop(1, '#0a2a40'); x.fillStyle = gr; x.fill();
+  // buoy (body frame: origin at still waterline, z up)
+  const R = M.radius, D = M.draft, F = M.freeboard;
+  x.save(); x.translate(cx, cy - hv * s); x.rotate(pt);
+  x.fillStyle = 'rgba(235,240,245,0.18)'; x.strokeStyle = '#dfe7ee'; x.lineWidth = 2;
+  x.beginPath(); x.rect(-R * s, -F * s, 2 * R * s, (F + D) * s); x.fill(); x.stroke();
+  x.fillStyle = '#e04f4f'; x.fillRect(-R * s, -F * s, 2 * R * s, 6);              // deck stripe
+  x.strokeStyle = '#dfe7ee'; x.beginPath(); x.moveTo(0, -F * s); x.lineTo(0, -(F + 0.35) * s); x.stroke();   // mast
+  x.fillStyle = '#ffd34d'; x.beginPath(); x.arc(0, -(F + 0.38) * s, 5, 0, 7); x.fill();
+  x.restore();
+  // pendulum in world frame from the hinge (hinge fixed to buoy at pivot_z on the axis)
+  const hx = cx + Math.sin(pt) * M.pivot_z * s, hy = cy - hv * s - Math.cos(pt) * M.pivot_z * s;
+  const b1x = hx + M.l1 * s * Math.sin(th1), b1y = hy + M.l1 * s * Math.cos(th1);
+  const b2x = b1x + M.l2 * s * Math.sin(th2), b2y = b1y + M.l2 * s * Math.cos(th2);
+  const col = side === 'p' ? '#f2a541' : '#4fd1a5';
+  x.strokeStyle = col; x.lineWidth = 4; x.lineCap = 'round';
+  x.beginPath(); x.moveTo(hx, hy); x.lineTo(b1x, b1y); x.lineTo(b2x, b2y); x.stroke();
+  x.fillStyle = '#fff'; x.beginPath(); x.arc(hx, hy, 4, 0, 7); x.fill();
+  x.fillStyle = col; x.beginPath(); x.arc(b1x, b1y, 7, 0, 7); x.fill(); x.beginPath(); x.arc(b2x, b2y, 6, 0, 7); x.fill();
+  // scale bar
+  x.strokeStyle = '#9fb3c8'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(14, h - 16); x.lineTo(14 + s, h - 16); x.stroke();
+  x.fillStyle = '#9fb3c8'; x.font = '12px system-ui'; x.fillText('1 m', 18 + s, h - 12);
+  x.fillText(`pitch ${(pt * 180 / Math.PI).toFixed(1)}°   heave ${hv.toFixed(2)} m`, 14, 20);
+  return th1;
+}
+let ex = null;
+function drawEnergyAxes() { ex = null; }
+function drawEnergy() {
+  const c = $('ce'); const [x, w, h] = fit(c); const n = P.p_E.length, L = 48, Rm = 16, T = 14, B = 26;
+  const ymax = Math.max(P.p_E[n - 1], P.a_E[n - 1], 1e-6) * 1.08, ymin = Math.min(0, ...P.a_E.filter((_, i) => i % 30 === 0));
+  const X = i => L + (w - L - Rm) * i / (n - 1), Y = v => T + (h - T - B) * (1 - (v - ymin) / (ymax - ymin));
+  x.fillStyle = '#122233'; x.fillRect(0, 0, w, h);
+  x.strokeStyle = '#24384d'; x.lineWidth = 1; x.fillStyle = '#9fb3c8'; x.font = '12px system-ui';
+  for (let j = 0; j <= 4; j++) { const v = ymin + (ymax - ymin) * j / 4; x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(w - Rm, Y(v)); x.stroke(); x.fillText(v.toFixed(v < 10 ? 1 : 0), 4, Y(v) + 4); }
+  x.fillText('mJ', L + 4, T + 10); x.fillText('time (s)  0', L, h - 8); x.fillText(((n - 1) / M.fps).toFixed(0), w - Rm - 14, h - 8);
+  const line = (arr, col) => { x.strokeStyle = col; x.lineWidth = 2.5; x.beginPath(); for (let i = 0; i <= frame; i += 2) { i === 0 ? x.moveTo(X(i), Y(arr[i])) : x.lineTo(X(i), Y(arr[i])); } x.lineTo(X(frame), Y(arr[frame])); x.stroke(); };
+  line(P.p_E, '#f2a541'); line(P.a_E, '#4fd1a5');
+  x.strokeStyle = '#ffffff55'; x.beginPath(); x.moveTo(X(frame), T); x.lineTo(X(frame), h - B); x.stroke();
+}
+function tick(now) {
+  const dt = Math.max(0, Math.min(0.1, (now - last) / 1000)); last = now;
+  if (playing) { acc += dt * speed * M.fps; const adv = Math.floor(acc); acc -= adv; frame += adv; if (frame >= P.p_E.length) frame = 0; }
+  const a1 = drawScene($('cp'), 'p'), a2 = drawScene($('ca'), 'a'); drawEnergy();
+  const ts = Math.max(frame / M.fps, 1 / M.fps);
+  $('pE').textContent = P.p_E[frame].toFixed(1); $('aE').textContent = P.a_E[frame].toFixed(1);
+  $('pP').textContent = (P.p_E[frame] / ts).toFixed(2); $('aP').textContent = (P.a_E[frame] / ts).toFixed(2);
+  $('pA').textContent = (a1 * 180 / Math.PI).toFixed(0); $('aA').textContent = (a2 * 180 / Math.PI).toFixed(0);
+  const n = P.p_E.length - 1, g = (P.a_E[n] - P.p_E[n]) / Math.max(Math.abs(P.p_E[n]), 1e-9) * 100;
+  $('gain').textContent = `full 60 s record: active net ${g >= 0 ? '+' : ''}${g.toFixed(0)}% vs passive (this wave record only)`;
+  $('clock').textContent = `t = ${(frame / M.fps).toFixed(1)} s of ${(n / M.fps).toFixed(0)} s`;
+  requestAnimationFrame(tick);
+}
+load(1); $('preset').value = 1; requestAnimationFrame(tick);
+</script>
+</body>
+</html>

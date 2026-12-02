@@ -1,0 +1,1 @@
+data_type,file,window_start_s,window_end_s,sea_state.Hs,sea_state.Tp,measured.pitch_rms_deg,hydro_check.pitch_rms_pred_from_measured_spectrum_deg,energy.measured_J,energy.predicted_J,energy.ratio_meas_over_pred,angles.meas_rms_deg,angles.pred_rms_deg

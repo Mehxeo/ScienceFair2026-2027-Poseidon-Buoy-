@@ -1,0 +1,149 @@
+data_type,test,config,sweep,frequency_Hz,wave_period_s,excitation,load_R_ohm,mean_power_mW
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.65,,0.6 m/s^2,8.0,3.548125175233776e-05
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.7,,0.6 m/s^2,8.0,0.7045342989463901
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.75,,0.6 m/s^2,8.0,13.120553530688142
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.8,,0.6 m/s^2,8.0,74.33338373849156
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.85,,0.6 m/s^2,8.0,21.491521091156535
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.9,,0.6 m/s^2,8.0,2.84365241049878
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,0.95,,0.6 m/s^2,8.0,0.11413011438500646
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.0,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.05,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.1,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.15,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.2,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.25,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,up,1.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.65,,0.6 m/s^2,8.0,0.00019143127719966659
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.7,,0.6 m/s^2,8.0,0.7027984605526642
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.75,,0.6 m/s^2,8.0,13.118590495881694
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.8,,0.6 m/s^2,8.0,74.32627312633566
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.85,,0.6 m/s^2,8.0,21.491964493903968
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.9,,0.6 m/s^2,8.0,2.8412619978717752
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,0.95,,0.6 m/s^2,8.0,0.1148395245015903
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.0,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.05,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.1,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.15,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.2,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.25,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,double,down,1.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.65,,0.6 m/s^2,8.0,0.00019687178806024894
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.7,,0.6 m/s^2,8.0,0.9024310183748551
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.75,,0.6 m/s^2,8.0,11.910447344658023
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.8,,0.6 m/s^2,8.0,67.86699207211694
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.85,,0.6 m/s^2,8.0,34.76760198047878
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.9,,0.6 m/s^2,8.0,8.170865303219761
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,0.95,,0.6 m/s^2,8.0,1.3589514214289942
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.0,,0.6 m/s^2,8.0,0.0999610010138604
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.05,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.1,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.15,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.2,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.25,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,up,1.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.65,,0.6 m/s^2,8.0,0.0002518553530279303
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.7,,0.6 m/s^2,8.0,0.9021477821660293
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.75,,0.6 m/s^2,8.0,11.909950456723838
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.8,,0.6 m/s^2,8.0,67.8745972444646
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.85,,0.6 m/s^2,8.0,34.768524682705504
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.9,,0.6 m/s^2,8.0,8.17081814674557
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,0.95,,0.6 m/s^2,8.0,1.3588553406939934
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.0,,0.6 m/s^2,8.0,0.10002957160588463
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.05,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.1,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.15,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.2,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.25,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.3,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.35,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.4,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.45,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.5,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.55,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",bench harmonic shaking,single,down,1.6,,0.6 m/s^2,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.4,2.5,H = 0.3 m,8.0,0.06942703672520403
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.3333333333333333,3.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.2857142857142857,3.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.25,4.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.2222222222222222,4.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.2,5.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.18181818181818182,5.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.16666666666666666,6.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.15384615384615385,6.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.14285714285714285,7.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.13333333333333333,7.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.125,8.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.11764705882352941,8.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.1111111111111111,9.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.10526315789473684,9.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.1,10.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.09523809523809523,10.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.09090909090909091,11.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.08695652173913043,11.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,double,,0.08333333333333333,12.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.4,2.5,H = 0.3 m,8.0,0.021859041789378468
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.3333333333333333,3.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.2857142857142857,3.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.25,4.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.2222222222222222,4.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.2,5.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.18181818181818182,5.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.16666666666666666,6.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.15384615384615385,6.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.14285714285714285,7.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.13333333333333333,7.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.125,8.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.11764705882352941,8.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.1111111111111111,9.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.10526315789473684,9.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.1,10.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.09523809523809523,10.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.09090909090909091,11.0,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.08695652173913043,11.5,H = 0.3 m,8.0,0.0
+"SIMULATION, hardware numbers PLACEHOLDER (not yet measured)",ocean regular waves,single,,0.08333333333333333,12.0,H = 0.3 m,8.0,0.0

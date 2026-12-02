@@ -1,0 +1,390 @@
+{
+ "meta": {
+  "buoy": {
+   "radius": 0.5,
+   "draft": 0.5,
+   "freeboard": 0.3,
+   "zg": -0.3,
+   "k_pitch": 0.35,
+   "pivot_z": 0.15,
+   "visc_zeta": 0.05,
+   "mesh_res": [
+    6,
+    32,
+    14
+   ]
+  },
+  "natural_periods_s": {
+   "heave": 1.7539760416656391,
+   "pitch": 1.8772160725902303
+  },
+  "T": 300.0,
+  "dt": 0.001,
+  "P_AUX_mW": 0.3,
+  "pick": {
+   "vd0.5": 8.0,
+   "vd0.3": 8.0,
+   "eta0.85": 0.04,
+   "eta0.7": 0.04
+  },
+  "dev_seeds": [
+   101,
+   102
+  ],
+  "test_seeds": [
+   901,
+   902,
+   903
+  ]
+ },
+ "summary": {
+  "eta0.85": {
+   "mean_diff_mW": -40.20988613566623,
+   "ci_mW": [
+    -82.07314763903241,
+    -8.100073826201236
+   ],
+   "frac_active_wins": 0.7333333333333333
+  },
+  "eta0.7": {
+   "mean_diff_mW": -59.87170201887681,
+   "ci_mW": [
+    -112.98795368717926,
+    -19.024991406868324
+   ],
+   "frac_active_wins": 0.6444444444444445
+  }
+ },
+ "rows": [
+  {
+   "Hs": 0.5,
+   "Tp": 3.0,
+   "passive_mW": 0.6932311880291716,
+   "lowdrop_mW": 1.8077564131630866,
+   "maxang_deg": 35.56543050465807,
+   "active_eta0.85_mW": 5.239189093394198,
+   "gain_vs_best_passive_eta0.85_pct": 189.8172040904022,
+   "active_eta0.7_mW": 4.261685135736322,
+   "gain_vs_best_passive_eta0.7_pct": 135.74443463207086
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 4.0,
+   "passive_mW": 0.06200792208214252,
+   "lowdrop_mW": 0.2642469378520851,
+   "maxang_deg": 25.687197843553967,
+   "active_eta0.85_mW": 1.758172681026711,
+   "gain_vs_best_passive_eta0.85_pct": 565.3521495151123,
+   "active_eta0.7_mW": 1.3949657373160893,
+   "gain_vs_best_passive_eta0.7_pct": 427.90232827482583
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 5.0,
+   "passive_mW": 0.0005540045574229449,
+   "lowdrop_mW": 0.017727924846964383,
+   "maxang_deg": 17.19732247329073,
+   "active_eta0.85_mW": 0.5784166907784964,
+   "gain_vs_best_passive_eta0.85_pct": 3162.7433598216144,
+   "active_eta0.7_mW": 0.42340198064111256,
+   "gain_vs_best_passive_eta0.7_pct": 2288.333571447947
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 6.0,
+   "passive_mW": 0.0,
+   "lowdrop_mW": 0.0005410798811630047,
+   "maxang_deg": 10.938421958681058,
+   "active_eta0.85_mW": 0.1337727088770064,
+   "gain_vs_best_passive_eta0.85_pct": 24623.282741445393,
+   "active_eta0.7_mW": 0.057224583781057325,
+   "gain_vs_best_passive_eta0.7_pct": 10475.995481121567
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 8.0,
+   "passive_mW": 0.0,
+   "lowdrop_mW": 0.0,
+   "maxang_deg": 6.29620226554867,
+   "active_eta0.85_mW": -0.1591461425701358,
+   "gain_vs_best_passive_eta0.85_pct": -15914614257.01358,
+   "active_eta0.7_mW": -0.1840027056459981,
+   "gain_vs_best_passive_eta0.7_pct": -18400270564.599808
+  },
+  {
+   "Hs": 0.5,
+   "Tp": 10.0,
+   "passive_mW": 0.0,
+   "lowdrop_mW": 0.0,
+   "maxang_deg": 3.98951069754771,
+   "active_eta0.85_mW": -0.24184539791817744,
+   "gain_vs_best_passive_eta0.85_pct": -24184539791.817745,
+   "active_eta0.7_mW": -0.25210797475614655,
+   "gain_vs_best_passive_eta0.7_pct": -25210797475.61466
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 3.0,
+   "passive_mW": 29.20440051064905,
+   "lowdrop_mW": 35.98373744659003,
+   "maxang_deg": 1219.576948922968,
+   "active_eta0.85_mW": 42.60382990536212,
+   "gain_vs_best_passive_eta0.85_pct": 18.397456541578467,
+   "active_eta0.7_mW": 35.032565804417075,
+   "gain_vs_best_passive_eta0.7_pct": -2.6433375454252173
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 4.0,
+   "passive_mW": 4.032085708534907,
+   "lowdrop_mW": 6.275621014106238,
+   "maxang_deg": 70.05054152269399,
+   "active_eta0.85_mW": 10.8387925088107,
+   "gain_vs_best_passive_eta0.85_pct": 72.7126683470439,
+   "active_eta0.7_mW": 8.873123242550088,
+   "gain_vs_best_passive_eta0.7_pct": 41.3903615690818
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 5.0,
+   "passive_mW": 0.48892804300670967,
+   "lowdrop_mW": 1.184118309132847,
+   "maxang_deg": 42.51142992091735,
+   "active_eta0.85_mW": 3.81558063349631,
+   "gain_vs_best_passive_eta0.85_pct": 222.22967959092986,
+   "active_eta0.7_mW": 3.0893016981734163,
+   "gain_vs_best_passive_eta0.7_pct": 160.89468208930674
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 6.0,
+   "passive_mW": 0.039064485422013906,
+   "lowdrop_mW": 0.20821886442187817,
+   "maxang_deg": 26.691065507296454,
+   "active_eta0.85_mW": 1.5963066569735993,
+   "gain_vs_best_passive_eta0.85_pct": 666.6484309218384,
+   "active_eta0.7_mW": 1.261664305742958,
+   "gain_vs_best_passive_eta0.7_pct": 505.931796451768
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 8.0,
+   "passive_mW": 2.672707799063501e-06,
+   "lowdrop_mW": 0.0030790622315951433,
+   "maxang_deg": 14.29766463173844,
+   "active_eta0.85_mW": 0.28785166822116115,
+   "gain_vs_best_passive_eta0.85_pct": 9248.679778779146,
+   "active_eta0.7_mW": 0.18411313853506672,
+   "gain_vs_best_passive_eta0.7_pct": 5879.5198890697575
+  },
+  {
+   "Hs": 1.0,
+   "Tp": 10.0,
+   "passive_mW": 0.0,
+   "lowdrop_mW": 1.0668735341292975e-05,
+   "maxang_deg": 8.773331993223684,
+   "active_eta0.85_mW": -0.05983825219581875,
+   "gain_vs_best_passive_eta0.85_pct": -560974.8392531292,
+   "active_eta0.7_mW": -0.10221973710244323,
+   "gain_vs_best_passive_eta0.7_pct": -958224.2184048304
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 3.0,
+   "passive_mW": 263.1310012749483,
+   "lowdrop_mW": 250.3402870847935,
+   "maxang_deg": 8414.124612186935,
+   "active_eta0.85_mW": 238.16186240616398,
+   "gain_vs_best_passive_eta0.85_pct": -10.881638801612842,
+   "active_eta0.7_mW": 196.08035727566494,
+   "gain_vs_best_passive_eta0.7_pct": -26.628218611254656
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 4.0,
+   "passive_mW": 26.130235833940365,
+   "lowdrop_mW": 31.870074209606567,
+   "maxang_deg": 1588.2743686304361,
+   "active_eta0.85_mW": 38.26533257641506,
+   "gain_vs_best_passive_eta0.85_pct": 20.066656653346534,
+   "active_eta0.7_mW": 31.45968565116492,
+   "gain_vs_best_passive_eta0.7_pct": -1.2876925097273282
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 5.0,
+   "passive_mW": 4.151592838453791,
+   "lowdrop_mW": 6.512380789496759,
+   "maxang_deg": 81.15758370131294,
+   "active_eta0.85_mW": 11.200663844748235,
+   "gain_vs_best_passive_eta0.85_pct": 71.99030902512322,
+   "active_eta0.7_mW": 9.171134930969323,
+   "gain_vs_best_passive_eta0.7_pct": 40.8261468027274
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 6.0,
+   "passive_mW": 0.7200178578365173,
+   "lowdrop_mW": 1.594458035509955,
+   "maxang_deg": 47.77343668481912,
+   "active_eta0.85_mW": 4.537390139816857,
+   "gain_vs_best_passive_eta0.85_pct": 184.5725656470893,
+   "active_eta0.7_mW": 3.683733056319814,
+   "gain_vs_best_passive_eta0.7_pct": 131.03355336295488
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 8.0,
+   "passive_mW": 0.010367743949824053,
+   "lowdrop_mW": 0.08833171163224247,
+   "maxang_deg": 23.753041829694148,
+   "active_eta0.85_mW": 1.0920616688324192,
+   "gain_vs_best_passive_eta0.85_pct": 1136.318926298038,
+   "active_eta0.7_mW": 0.8464037272737354,
+   "gain_vs_best_passive_eta0.7_pct": 858.2104904721268
+  },
+  {
+   "Hs": 1.5,
+   "Tp": 10.0,
+   "passive_mW": 1.4800348871693888e-06,
+   "lowdrop_mW": 0.002415209056253315,
+   "maxang_deg": 14.357990054326702,
+   "active_eta0.85_mW": 0.25524463949075454,
+   "gain_vs_best_passive_eta0.85_pct": 10468.221364932795,
+   "active_eta0.7_mW": 0.15726029134533676,
+   "gain_vs_best_passive_eta0.7_pct": 6411.249655104092
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 3.0,
+   "passive_mW": 792.9551717300697,
+   "lowdrop_mW": 735.0960390240989,
+   "maxang_deg": 15676.893578124398,
+   "active_eta0.85_mW": 607.8271923114355,
+   "gain_vs_best_passive_eta0.85_pct": -23.34658830898623,
+   "active_eta0.7_mW": 500.51062896235675,
+   "gain_vs_best_passive_eta0.7_pct": -36.880337400367466
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 4.0,
+   "passive_mW": 146.38062477832833,
+   "lowdrop_mW": 132.0739626398508,
+   "maxang_deg": 6612.183325405355,
+   "active_eta0.85_mW": 124.35287613451102,
+   "gain_vs_best_passive_eta0.85_pct": -18.277943651434565,
+   "active_eta0.7_mW": 102.35530975783345,
+   "gain_vs_best_passive_eta0.7_pct": -32.73427481840827
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 5.0,
+   "passive_mW": 15.81925245395793,
+   "lowdrop_mW": 20.259536010606542,
+   "maxang_deg": 1216.6888939477456,
+   "active_eta0.85_mW": 26.446297775363366,
+   "gain_vs_best_passive_eta0.85_pct": 30.53752939612164,
+   "active_eta0.7_mW": 21.726362873828677,
+   "gain_vs_best_passive_eta0.7_pct": 7.240179945158687
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 6.0,
+   "passive_mW": 3.225579898168138,
+   "lowdrop_mW": 5.293960646318941,
+   "maxang_deg": 77.07409923878838,
+   "active_eta0.85_mW": 9.719655067175832,
+   "gain_vs_best_passive_eta0.85_pct": 83.59892935611863,
+   "active_eta0.7_mW": 7.951480643556696,
+   "gain_vs_best_passive_eta0.7_pct": 50.19908863670178
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 8.0,
+   "passive_mW": 0.1381173330268402,
+   "lowdrop_mW": 0.4720178324720563,
+   "maxang_deg": 34.70869735385898,
+   "active_eta0.85_mW": 2.340698724607177,
+   "gain_vs_best_passive_eta0.85_pct": 395.8920116107579,
+   "active_eta0.7_mW": 1.8746930673235715,
+   "gain_vs_best_passive_eta0.7_pct": 297.1657294186135
+  },
+  {
+   "Hs": 2.0,
+   "Tp": 10.0,
+   "passive_mW": 0.001763468140227697,
+   "lowdrop_mW": 0.031197939374760852,
+   "maxang_deg": 20.60334587448833,
+   "active_eta0.85_mW": 0.7188982972064648,
+   "gain_vs_best_passive_eta0.85_pct": 2204.3133989421553,
+   "active_eta0.7_mW": 0.5390927153465087,
+   "gain_vs_best_passive_eta0.7_pct": 1627.9753924473453
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 3.0,
+   "passive_mW": 2465.2876307440974,
+   "lowdrop_mW": 2411.0938947114328,
+   "maxang_deg": 15991.626528069037,
+   "active_eta0.85_mW": 1497.5528133393368,
+   "gain_vs_best_passive_eta0.85_pct": -39.434929359095996,
+   "active_eta0.7_mW": 1233.2258462794591,
+   "gain_vs_best_passive_eta0.7_pct": -50.125024085424585
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 4.0,
+   "passive_mW": 520.9272118896439,
+   "lowdrop_mW": 573.0382767700289,
+   "maxang_deg": 12076.70063677369,
+   "active_eta0.85_mW": 520.2616030450674,
+   "gain_vs_best_passive_eta0.85_pct": -9.209973550535056,
+   "active_eta0.7_mW": 428.3977907430032,
+   "gain_vs_best_passive_eta0.7_pct": -25.240981604632438
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 5.0,
+   "passive_mW": 133.04127557888822,
+   "lowdrop_mW": 134.2566032007839,
+   "maxang_deg": 7015.521405973311,
+   "active_eta0.85_mW": 142.2699765066637,
+   "gain_vs_best_passive_eta0.85_pct": 1.8204916870212953,
+   "active_eta0.7_mW": 117.1105688878426,
+   "gain_vs_best_passive_eta0.7_pct": -16.18571958259655
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 6.0,
+   "passive_mW": 21.601767852202595,
+   "lowdrop_mW": 26.758900244799637,
+   "maxang_deg": 879.4828663009353,
+   "active_eta0.85_mW": 33.245560670991665,
+   "gain_vs_best_passive_eta0.85_pct": 24.241132359139662,
+   "active_eta0.7_mW": 27.325755846700005,
+   "gain_vs_best_passive_eta0.7_pct": 2.1183815355436044
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 8.0,
+   "passive_mW": 1.6275710074564074,
+   "lowdrop_mW": 3.0066869216364664,
+   "maxang_deg": 62.251956005803386,
+   "active_eta0.85_mW": 6.681119311888489,
+   "gain_vs_best_passive_eta0.85_pct": 122.20867972020572,
+   "active_eta0.7_mW": 5.449157080378682,
+   "gain_vs_best_passive_eta0.7_pct": 81.23460215182091
+  },
+  {
+   "Hs": 3.0,
+   "Tp": 10.0,
+   "passive_mW": 0.11210514496759905,
+   "lowdrop_mW": 0.4082617926874588,
+   "maxang_deg": 34.84204023246104,
+   "active_eta0.85_mW": 2.1883709319165594,
+   "gain_vs_best_passive_eta0.85_pct": 436.0214869756002,
+   "active_eta0.7_mW": 1.7492466498136374,
+   "gain_vs_best_passive_eta0.7_pct": 328.46200186867776
+  }
+ ]
+}

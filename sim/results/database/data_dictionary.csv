@@ -1,0 +1,24 @@
+table,column,unit,meaning
+ALL,split,,"dev = used to tune settings; test = locked, used only for reported results"
+ALL,Hs_m,m,significant wave height of the sea state
+ALL,Tp_s,s,peak wave period of the sea state
+ALL,seed,,random-wave seed; same seed = identical waves for every configuration (paired design)
+ALL,config,,double = elbow free; single = SAME hardware with the elbow pinned
+ALL,interface,,passive = diode bridge + resistor; active = converter commanding torque -c*w
+ALL,mean_power_mW,mW,"average electrical power over the run (see power_note: passive is delivered, active is gross)"
+ALL,*_net_mW,mW,after subtracting the controller's own power (and sleep/switch costs for switching)
+ALL,inactive_emf_below_0p05V_pct,%,time the generator voltage was below 0.05 V (the 2026 'inactive time' rule)
+ALL,no_output_pct,%,time nothing reached the load (diode bridge not conducting)
+ALL,max_abs_upper_arm_deg,deg,largest upper-arm angle from vertical; > 180 means full rotations (whirling)
+ocean_runs,frozen_setting,,True = the one resistor/damping chosen on dev seeds and used for all reported results
+ocean_runs,load_R_ohm / damping_c_Nms,ohm / N m s,passive load resistor / active damping setting
+switching_*,oracle_mW,mW,"best fixed choice per record picked with hindsight: an upper bound, not achievable"
+switching_*,threshold_V2,V^2,switch-on threshold on the moving average of generator voltage squared
+hypotheses,wilcoxon_p_holm,,paired Wilcoxon p-value after Holm correction for the 5 hypotheses
+hypotheses,ci95_median_diff,mW or pp,bootstrap 95% CI of the median paired difference
+hypotheses,geo_mean_ratio,,geometric mean of first/second (e.g. double/single); < 1 means the second was higher
+freq_response,sweep,,up / down: nonlinear systems can give different answers depending on sweep direction
+regime_runs,rms_base_accel_ms2,m/s^2,strength of broadband shaking (bench)
+buoy_design_states,design,,index into buoy_designs (55-gal drum variants)
+field_sessions,energy.ratio_meas_over_pred,,measured / model-predicted energy for the same measured motion (1 = perfect)
+rig_trials,E_meas_J / E_sim_J,J,measured energy / simulated energy for each rig trial

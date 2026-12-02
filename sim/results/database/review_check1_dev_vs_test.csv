@@ -1,0 +1,9 @@
+config,interface,split,frozen_setting,best_setting,frozen_score,best_score
+double,passive,dev,8.0,8.0,0.9996,0.9996
+double,passive,test,8.0,8.0,0.9935,0.9935
+double,active,dev,0.08,0.08,1.0,1.0
+double,active,test,0.08,0.08,0.9995,0.9995
+single,passive,dev,8.0,8.0,0.9898,0.9898
+single,passive,test,8.0,8.0,0.9884,0.9884
+single,active,dev,0.08,0.08,1.0,1.0
+single,active,test,0.08,0.08,0.9998,0.9998

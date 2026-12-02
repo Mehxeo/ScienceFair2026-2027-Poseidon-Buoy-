@@ -1,0 +1,11 @@
+item,value
+What this is,"All Poseidon Control results in tidy tables: one tab per experiment, one row per run or sea state."
+Exported,2026-11-28T02:12:35
+Code version,v7 (2026-11-28)
+Hardware parameters,PLACEHOLDER (not yet measured)
+How to read it,Start with ocean_states and hypotheses; drill into ocean_runs for every individual run. data_dictionary explains every column.
+Rule for analysis,"Report results from split = test only. Compare configurations only on the same seed (paired). SIMULATION rows are predictions, not measurements."
+Superseded results,The bench-only pilot from Nov 19-22 is listed in provenance as SUPERSEDED and not included as tables.
+Reproduce,"Colab notebook 'Poseidon_Colab.ipynb' or: python3 run_all.py, then python3 export_results.py"
+AI disclosure,Code and simulations AI-assisted (Claude); see the AI Use Log. Interpretation and conclusions belong to the students.
+Scientist review,"Tabs starting 'review_' hold independent AI checks of these data (science_review.py): checks and patterns, not conclusions."
