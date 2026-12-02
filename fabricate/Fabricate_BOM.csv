@@ -1,0 +1,31 @@
+"Poseidon field buoy: parts list for the Fabricate grant. VERIFIED = vendor price checked Dec 1, 2026; ESTIMATE = check before submitting.",,,,,,,,
+Item,Purpose,Qty,Unit price (USD),Line total,Where,Price status,In Tier 3 grant cart (max $125),In Tier 2 grant cart (max $250)
+Adafruit ESP32-S3 Feather (5477 or 5323),Logger brain,1,17.5,,adafruit.com,VERIFIED list price,1,1
+Adafruit BNO085 9-DOF IMU (4754),Hull motion at the hinge,1,29.5,,adafruit.com/product/4754,VERIFIED list price,1,1
+Adafruit INA219 current sensor (904),Harvested power (V and I at load),1,9.95,,adafruit.com/product/904,VERIFIED list price,1,1
+AS5600 magnetic angle sensor + magnet (upper arm),Arm angle: strongest model check,1,7.83,,generic module or Adafruit 6357,VERIFIED generic listing,1,1
+"AS5600 #2 (elbow, optional)",Second arm angle,1,7.83,,same,VERIFIED generic listing,0,0
+Adalogger FeatherWing (RTC + microSD),Timestamped logging,1,8.95,,adafruit.com,ESTIMATE - check,1,1
+microSD card 16 GB,Data storage,1,8,,any,ESTIMATE,1,1
+"LiPo battery 3.7 V ~2500 mAh, protected",Logger power,1,14.95,,adafruit.com,ESTIMATE - check,1,1
+Schottky diodes (bridge) + load resistor assortment,Passive interface + test loads,1,9,,DigiKey / Amazon,ESTIMATE,1,1
+Small DC gearmotor used as generator,Arm rotation -> electricity,1,22,,Pololu / Amazon,ESTIMATE,0,1
+608 bearings (pack) + shafts,Low-friction hinges,1,10,,Amazon / hardware store,ESTIMATE,0,1
+"Pendulum arms + masses (aluminum flat bar, bolts, steel nuts)",Small double pendulum,1,15,,hardware store,ESTIMATE,0,1
+Custom carrier PCB (5 boards) + connectors,YOUR design: Feather + sensors + bridge + load + connectors,1,25,,JLCPCB/PCBWay incl. shipping,ESTIMATE,0,1
+Used food-grade open-head 55-gal drum,Buoy hull,1,40,,local marketplace (new: Home Depot PFR55-OC $127.42 VERIFIED),ESTIMATE,0,0
+Steel pipe 1 in x 24 in + floor flange + backing plate,Rigid keel,1,28,,hardware store,ESTIMATE,0,0
+Concrete mix 60 lb bags,~62 kg ballast cast on the keel,3,6.5,,hardware store,ESTIMATE,0,1
+Marine sealant + stainless bolts/washers,Watertight joints,1,20,,hardware store,ESTIMATE,0,1
+IP67 box + cable glands + desiccant (or dry bag),Keeps electronics dry,1,22,,Amazon,ESTIMATE,0,0
+Floating tether line 50 ft + float + flag,"Attended, tethered deployment",1,22,,marine store (or borrow),ESTIMATE,0,0
+All parts (full build),,,,,,,,
+Tier 3 grant cart (parts),,,,,,,,
+Tier 2 grant cart (parts),,,,,,,,
+Tax rate (edit),0.06,,,,,,,
+Shipping allowance per order (edit),12,,,,,,,
+Tier 3 cart incl. tax + shipping (must be <= $125),,,,,,,,
+Tier 2 cart incl. tax + shipping (must be <= $250),,,,,,,,
+Self-funded / borrowed if Tier 2 (rest of full build),,,,,,,,
+Self-funded / borrowed if Tier 3,,,,,,,,
+"Tiers depend on effort and polish, not cost: plan the grant cart to fit your tier and pay for (or borrow) the hardware-store items yourself.",,,,,,,,
