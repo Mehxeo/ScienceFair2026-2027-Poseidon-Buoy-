@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poseidon Rig 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: exact, calm engineering drawing set; the model is the hero.
+   IDEA: an architect's monograph plate - one big exact object, parts schedule beside it.
+   PICTURE: the live 3D rig, orbitable, parts highlight in safety yellow when picked.
+   COLOUR+TYPE: white / black / concrete #d8d8d4 planes / safety yellow #ffe600 on one element; Hanken Grotesk.
+   LAYOUT: modest title in the corner, viewer ~70% width, parts schedule column; stacks under 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ececea);--mute:light-dark(#5d5d58,#a3a39d);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#e6e6e2,#33332f);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;padding:20px max(3vw,16px) 12px}
+h1{font-size:clamp(24px,3vw,34px);line-height:1.05;margin:0;font-weight:600;text-wrap:balance}
+.sub{color:var(--mute);font-size:14px;margin:0}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0;border-top:1px solid var(--line)}
+.stage{position:relative;height:calc(100vh - 92px);min-height:440px;background:var(--plane)}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.views{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px}
+button{font:500 14px/1 "Hanken Grotesk",sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:2px;cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}button:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.info{position:absolute;left:12px;right:12px;bottom:12px;max-width:520px;background:var(--bg);border-left:6px solid var(--hi);padding:12px 14px;font-size:15px;box-shadow:0 2px 12px #0002}
+.info b{display:block;font-size:17px}.info span{color:var(--mute)}
+.hint{position:absolute;right:12px;top:12px;font-size:13px;color:var(--mute);background:var(--bg);padding:6px 10px;border-radius:2px}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+aside{border-left:1px solid var(--line);height:calc(100vh - 92px);overflow:auto;padding:14px 16px 24px}
+aside h2{font-size:13px;font-weight:600;color:var(--mute);margin:18px 0 6px}
+.grp{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.grp label{display:flex;gap:8px;align-items:center;font-weight:600;cursor:pointer}
+.grp input{width:18px;height:18px;accent-color:#111}
+.grp .n{color:var(--mute);font-size:13px}
+ul{list-style:none;margin:0 0 4px;padding:0}
+li button{width:100%;text-align:left;border:0;border-radius:0;min-height:34px;padding:6px 8px;font-weight:400;line-height:1.3}
+li button:hover{background:var(--plane);color:var(--ink)}
+li button.on{background:var(--hi);color:#111}
+.foot{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:900px){main{grid-template-columns:1fr}.stage{height:62vh}aside{height:auto;border-left:0;border-top:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><h1>Poseidon Control test rig</h1><p class="sub">Interactive CAD model · 88 parts from the hardware budget · dimensions in mm match the pilot simulator</p></header>
+<main>
+<div class="stage">
+<canvas id="c" aria-label="3D model of the double-pendulum test rig"></canvas>
+<div id="load">Loading model…</div>
+<div class="views" role="group" aria-label="Camera views">
+<button data-v="iso">Overview</button><button data-v="front">Front</button><button data-v="rear">Rear</button><button data-v="drive">Drivetrain</button><button data-v="elec">Electronics</button><button id="xray" aria-pressed="false">X-ray</button>
+</div>
+<div class="hint">Drag to orbit · scroll to zoom · right-drag to pan · click a part</div>
+<div class="info" id="info"><b>Click any part</b><span>or pick one from the schedule to highlight it.</span></div>
+</div>
+<aside><h2>Parts schedule</h2><div id="list"></div>
+<p class="foot">Display pose: upper arm 25°, lower arm −15°, slide centred. Masses, lengths and the 1:18.4 belt step-up are placeholders until you measure your own rig. Exact model: poseidon_rig.step (opens in Fusion 360, Onshape, FreeCAD).</p></aside>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="rig_model.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+const PARTS=[["p000", "Base plate (12–18 mm plywood, 800 x 400)", "Frame", ""], ["p001", "V-Slot 20x40 linear rail, 500 mm (OpenBuilds actuator)", "Wave maker", ""], ["p002", "Actuator end mount (motor side)", "Wave maker", ""], ["p003", "Actuator end mount (idler side)", "Wave maker", ""], ["p004", "NEMA 23 stepper motor", "Wave maker", "57 x 57 x 56 mm, drives the slide belt"], ["p005", "Stepper shaft", "Wave maker", ""], ["p006", "GT2 20T drive pulley (slide)", "Wave maker", ""], ["p007", "Idler pulley (slide)", "Wave maker", ""], ["p008", "GT2 belt (slide)", "Wave maker", ""], ["p009", "Gantry plate (V-Slot 20 mm)", "Wave maker", ""], ["p010", "V-wheel", "Wave maker", ""], ["p011", "Wheel standoff", "Wave maker", ""], ["p012", "V-wheel", "Wave maker", ""], ["p013", "Wheel standoff", "Wave maker", ""], ["p014", "V-wheel", "Wave maker", ""], ["p015", "Wheel standoff", "Wave maker", ""], ["p016", "V-wheel", "Wave maker", ""], ["p017", "Wheel standoff", "Wave maker", ""], ["p018", "Belt clamp", "Wave maker", ""], ["p019", "Base accelerometer (LIS3DH breakout)", "Sensors", "Logs real base motion"], ["p020", "Mast, 2020 extrusion, 590 mm", "Frame", ""], ["p021", "Corner gusset (5 mm aluminum)", "Frame", ""], ["p022", "Corner gusset (5 mm aluminum)", "Frame", ""], ["p023", "Top arm, 2020 extrusion, 150 mm", "Frame", ""], ["p024", "Bearing plate (6 mm aluminum)", "Drivetrain", ""], ["p025", "Flange bearing 608 / KFL08", "Drivetrain", ""], ["p026", "Flange bearing (intermediate shaft)", "Drivetrain", ""], ["p027", "Bearing plate (6 mm aluminum)", "Drivetrain", ""], ["p028", "Flange bearing 608 / KFL08", "Drivetrain", ""], ["p029", "Flange bearing (intermediate shaft)", "Drivetrain", ""], ["p030", "Main hinge shaft, 8 mm", "Drivetrain", "Carries upper link"], ["p031", "Intermediate shaft, 6 mm", "Drivetrain", ""], ["p032", "GT2 60T pulley, stage 1 (on hinge shaft)", "Drivetrain", ""], ["p033", "GT2 14T pulley, stage 1", "Drivetrain", ""], ["p034", "GT2 belt, stage 1", "Drivetrain", ""], ["p035", "GT2 60T pulley, stage 2", "Drivetrain", ""], ["p036", "GT2 14T pulley, stage 2 (on generator)", "Drivetrain", ""], ["p037", "GT2 belt, stage 2", "Drivetrain", ""], ["p038", "Generator: 12 V brushed DC motor (your existing motor)", "Drivetrain", "~Ke 0.038 V/(rad/s); x18.4 step-up -> ~0.7 V/(rad/s) at hinge"], ["p039", "Generator end cap", "Drivetrain", ""], ["p040", "Generator shaft", "Drivetrain", ""], ["p041", "Generator mount bracket", "Drivetrain", ""], ["p042", "Diametric magnet 6x2.5 (hinge 1)", "Sensors", ""], ["p043", "AS5600 encoder, hinge 1", "Sensors", "Upper-arm angle"], ["p044", "Encoder bracket", "Sensors", ""], ["p045", "Upper link, 25 x 6 mm aluminum bar", "Pendulum", "250 mm hinge to hinge"], ["p046", "Upper mass, steel disc 50 x 22 (~0.34 kg)", "Pendulum", ""], ["p047", "Elbow shaft 6 mm + bearing", "Pendulum", ""], ["p048", "Lower link, 20 x 6 mm aluminum bar", "Pendulum", "200 mm hinge to mass"], ["p049", "Lower mass, steel disc 45 x 20 (~0.25 kg)", "Pendulum", ""], ["p050", "Diametric magnet (hinge 2)", "Sensors", ""], ["p051", "AS5600 encoder, hinge 2 (on upper link)", "Sensors", "Lower-arm angle"], ["p052", "Electronics enclosure (open top)", "Electronics", ""], ["p053", "Perfboard 220 x 75", "Electronics", ""], ["p054", "Raspberry Pi Pico 2 #1 (logger)", "Electronics", ""], ["p055", "Raspberry Pi Pico 2 #2 (logger)", "Electronics", ""], ["p056", "INA228 power monitor #1 (harvester bus)", "Electronics", ""], ["p057", "INA228 power monitor #2 (controller supply)", "Electronics", ""], ["p058", "STM32 NUCLEO-L031K6 (controller)", "Electronics", ""], ["p059", "DRV8874 H-bridge (active converter)", "Electronics", ""], ["p060", "Wirewound resistor 5 W #1 (load bank)", "Electronics", ""], ["p061", "Wirewound resistor 5 W #2 (load bank)", "Electronics", ""], ["p062", "Wirewound resistor 5 W #3 (load bank)", "Electronics", ""], ["p063", "Wirewound resistor 5 W #4 (load bank)", "Electronics", ""], ["p064", "Wirewound resistor 5 W #5 (load bank)", "Electronics", ""], ["p065", "Wirewound resistor 5 W #6 (load bank)", "Electronics", ""], ["p066", "Wirewound resistor 5 W #7 (load bank)", "Electronics", ""], ["p067", "Wirewound resistor 5 W #8 (load bank)", "Electronics", ""], ["p068", "Logic-level MOSFET #1", "Electronics", ""], ["p069", "Logic-level MOSFET #2", "Electronics", ""], ["p070", "Logic-level MOSFET #3", "Electronics", ""], ["p071", "Logic-level MOSFET #4", "Electronics", ""], ["p072", "Logic-level MOSFET #5", "Electronics", ""], ["p073", "Logic-level MOSFET #6", "Electronics", ""], ["p074", "Logic-level MOSFET #7", "Electronics", ""], ["p075", "Logic-level MOSFET #8", "Electronics", ""], ["p076", "Schottky diode #1 (bridge)", "Electronics", ""], ["p077", "Schottky diode #2 (bridge)", "Electronics", ""], ["p078", "Schottky diode #3 (bridge)", "Electronics", ""], ["p079", "Schottky diode #4 (bridge)", "Electronics", ""], ["p080", "Supercapacitor 5 F #1", "Electronics", ""], ["p081", "Supercapacitor 5 F #2", "Electronics", ""], ["p082", "Fuse holder", "Electronics", ""], ["p083", "Terminal block", "Electronics", ""], ["p084", "TI BQ25570EVM (optional demo)", "Electronics", "Optional, stage C"], ["p085", "Nordic PPK2 power profiler (bench meter)", "Electronics", "Measures controller power, uA to A"], ["p086", "Emergency stop box", "Safety", ""], ["p087", "E-stop mushroom button", "Safety", ""]];
+{
+const GROUPS=['Pendulum','Drivetrain','Sensors','Frame','Wave maker','Electronics','Safety'];
+const byId=Object.fromEntries(PARTS.map(p=>[p[0],{id:p[0],name:p[1],group:p[2],note:p[3]}]));
+const canvas=document.getElementById('c'),stage=canvas.parentElement,info=document.getElementById('info');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.outputEncoding=THREE.sRGBEncoding;
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(35,1,0.01,20);
+const controls=new THREE.OrbitControls(camera,canvas);
+controls.enableDamping=true;controls.dampingFactor=0.12;
+scene.add(new THREE.HemisphereLight(0xffffff,0x8a8a84,0.85));
+const sun=new THREE.DirectionalLight(0xffffff,0.9);sun.position.set(-1.2,2.2,-1.6);scene.add(sun);
+const fill=new THREE.DirectionalLight(0xffffff,0.35);fill.position.set(1.5,0.8,1.8);scene.add(fill);
+const grid=new THREE.GridHelper(2,40,0x9a9a94,0xbdbdb8);grid.material.opacity=0.35;grid.material.transparent=true;scene.add(grid);
+const meshes=[];let selected=null,xray=false;const hidden=new Set();
+const HI=new THREE.Color(0xffe600);
+const VIEWS={
+ iso:{t:[0.02,0.3,-0.03],d:[-0.62,0.5,-0.8],r:1.55},
+ front:{t:[0,0.32,-0.05],d:[0,0.12,-1],r:1.45},
+ rear:{t:[0,0.32,0],d:[0.25,0.25,1],r:1.45},
+ drive:{t:[0,0.53,-0.06],d:[-0.75,0.3,0.6],r:0.5},
+ elec:{t:[0.21,0.03,0.097],d:[0.15,1,0.75],r:0.42}};
+function setView(k){const v=VIEWS[k];const d=new THREE.Vector3(...v.d).normalize().multiplyScalar(v.r);
+ controls.target.set(...v.t);camera.position.copy(controls.target).add(d);controls.update();}
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+const ro=new ResizeObserver(resize);ro.observe(stage);
+function paint(){for(const m of meshes){const sel=selected&&m.userData.pid===selected;
+ m.visible=!hidden.has(byId[m.userData.pid]?.group);
+ m.material.color.copy(sel?HI:m.userData.base);m.material.emissive.setHex(sel?0x332e00:0);
+ const fade=xray&&!sel&&!(selected===null&&byId[m.userData.pid]?.group==='Pendulum');
+ m.material.transparent=fade;m.material.opacity=fade?0.18:1;m.material.depthWrite=!fade;}
+ document.querySelectorAll('li button').forEach(b=>b.classList.toggle('on',b.dataset.id===selected));}
+function select(id){selected=id;const p=byId[id];
+ info.innerHTML=p?`<b>${p.name}</b><span>${p.group}${p.note?' · '+p.note:''}</span>`:'<b>Click any part</b><span>or pick one from the schedule to highlight it.</span>';paint();}
+// list
+const list=document.getElementById('list');
+list.innerHTML=GROUPS.map(g=>{const ps=PARTS.filter(p=>p[2]===g);const seen=new Set();
+ const items=ps.filter(p=>{const k=p[1].replace(/ #\d+.*$/,'');if(seen.has(k))return false;seen.add(k);return true;})
+ .map(p=>`<li><button data-id="${p[0]}">${p[1].replace(/ #\d+/,'')}${ps.filter(q=>q[1].replace(/ #\d+.*$/,'')===p[1].replace(/ #\d+.*$/,'')).length>1?' ×'+ps.filter(q=>q[1].replace(/ #\d+.*$/,'')===p[1].replace(/ #\d+.*$/,'')).length:''}</button></li>`).join('');
+ return `<div class="grp"><label><input type="checkbox" checked data-g="${g}">${g}</label><span class="n">${ps.length} parts</span></div><ul>${items}</ul>`;}).join('');
+list.addEventListener('click',e=>{const b=e.target.closest('li button');if(b)select(selected===b.dataset.id?null:b.dataset.id);});
+list.addEventListener('change',e=>{const g=e.target.dataset.g;if(!g)return;e.target.checked?hidden.delete(g):hidden.add(g);paint();});
+document.querySelectorAll('[data-v]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.v)));
+const xb=document.getElementById('xray');xb.addEventListener('click',()=>{xray=!xray;xb.setAttribute('aria-pressed',xray);paint();});
+// picking
+const ray=new THREE.Raycaster(),ptr=new THREE.Vector2();let down=null;
+canvas.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY];});
+canvas.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;
+ const r=canvas.getBoundingClientRect();ptr.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);
+ ray.setFromCamera(ptr,camera);const hit=ray.intersectObjects(meshes.filter(m=>m.visible&&!(m.material.transparent)),false)[0];
+ select(hit?hit.object.userData.pid:null);});
+const glbBuf=(()=>{try{const s=atob(window.RIG_GLB),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a.buffer;}catch(e){return null;}})();
+new THREE.GLTFLoader().parse(glbBuf,'',g=>{
+ const root=g.scene;root.scale.setScalar(0.001);scene.add(root);
+ root.traverse(o=>{if(!o.isMesh)return;let n=o,pid=null;while(n){if(byId[n.name]){pid=n.name;break;}n=n.parent;}
+  o.userData.pid=pid;const c=o.material.color.clone();
+  o.material=new THREE.MeshStandardMaterial({color:c,metalness:0.15,roughness:0.6,side:THREE.DoubleSide});
+  o.userData.base=c;meshes.push(o);});
+ document.getElementById('load').remove();setView('iso');paint();
+},()=>{document.getElementById('load').textContent='The model could not load. Use poseidon_rig.step instead.';});
+resize();setView('iso');
+(function loop(){requestAnimationFrame(loop);controls.update();renderer.render(scene,camera);})();
+}
+</script></body></html>

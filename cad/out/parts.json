@@ -1,0 +1,1069 @@
+{
+ "params": {
+  "l1": 250.0,
+  "l2": 200.0,
+  "hinge_z": 600.0,
+  "th1": 25.0,
+  "th2": -15.0,
+  "gantry_x": 0.0,
+  "rail_len": 500.0
+ },
+ "parts": [
+  {
+   "id": "p000",
+   "name": "Base plate (12\u201318 mm plywood, 800 x 400)",
+   "group": "Frame",
+   "note": "",
+   "color": [
+    0.8,
+    0.66,
+    0.45,
+    1
+   ]
+  },
+  {
+   "id": "p001",
+   "name": "V-Slot 20x40 linear rail, 500 mm (OpenBuilds actuator)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p002",
+   "name": "Actuator end mount (motor side)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p003",
+   "name": "Actuator end mount (idler side)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p004",
+   "name": "NEMA 23 stepper motor",
+   "group": "Wave maker",
+   "note": "57 x 57 x 56 mm, drives the slide belt",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p005",
+   "name": "Stepper shaft",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p006",
+   "name": "GT2 20T drive pulley (slide)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p007",
+   "name": "Idler pulley (slide)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p008",
+   "name": "GT2 belt (slide)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1
+   ]
+  },
+  {
+   "id": "p009",
+   "name": "Gantry plate (V-Slot 20 mm)",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p010",
+   "name": "V-wheel",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p011",
+   "name": "Wheel standoff",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p012",
+   "name": "V-wheel",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p013",
+   "name": "Wheel standoff",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p014",
+   "name": "V-wheel",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p015",
+   "name": "Wheel standoff",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p016",
+   "name": "V-wheel",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p017",
+   "name": "Wheel standoff",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p018",
+   "name": "Belt clamp",
+   "group": "Wave maker",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p019",
+   "name": "Base accelerometer (LIS3DH breakout)",
+   "group": "Sensors",
+   "note": "Logs real base motion",
+   "color": [
+    0.1,
+    0.25,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p020",
+   "name": "Mast, 2020 extrusion, 590 mm",
+   "group": "Frame",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p021",
+   "name": "Corner gusset (5 mm aluminum)",
+   "group": "Frame",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p022",
+   "name": "Corner gusset (5 mm aluminum)",
+   "group": "Frame",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p023",
+   "name": "Top arm, 2020 extrusion, 150 mm",
+   "group": "Frame",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p024",
+   "name": "Bearing plate (6 mm aluminum)",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p025",
+   "name": "Flange bearing 608 / KFL08",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p026",
+   "name": "Flange bearing (intermediate shaft)",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p027",
+   "name": "Bearing plate (6 mm aluminum)",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p028",
+   "name": "Flange bearing 608 / KFL08",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p029",
+   "name": "Flange bearing (intermediate shaft)",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p030",
+   "name": "Main hinge shaft, 8 mm",
+   "group": "Drivetrain",
+   "note": "Carries upper link",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p031",
+   "name": "Intermediate shaft, 6 mm",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p032",
+   "name": "GT2 60T pulley, stage 1 (on hinge shaft)",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p033",
+   "name": "GT2 14T pulley, stage 1",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p034",
+   "name": "GT2 belt, stage 1",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1
+   ]
+  },
+  {
+   "id": "p035",
+   "name": "GT2 60T pulley, stage 2",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p036",
+   "name": "GT2 14T pulley, stage 2 (on generator)",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p037",
+   "name": "GT2 belt, stage 2",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1
+   ]
+  },
+  {
+   "id": "p038",
+   "name": "Generator: 12 V brushed DC motor (your existing motor)",
+   "group": "Drivetrain",
+   "note": "~Ke 0.038 V/(rad/s); x18.4 step-up -> ~0.7 V/(rad/s) at hinge",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p039",
+   "name": "Generator end cap",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.85,
+    0.1,
+    0.1,
+    1
+   ]
+  },
+  {
+   "id": "p040",
+   "name": "Generator shaft",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p041",
+   "name": "Generator mount bracket",
+   "group": "Drivetrain",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p042",
+   "name": "Diametric magnet 6x2.5 (hinge 1)",
+   "group": "Sensors",
+   "note": "",
+   "color": [
+    0.7,
+    0.2,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p043",
+   "name": "AS5600 encoder, hinge 1",
+   "group": "Sensors",
+   "note": "Upper-arm angle",
+   "color": [
+    0.1,
+    0.25,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p044",
+   "name": "Encoder bracket",
+   "group": "Sensors",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p045",
+   "name": "Upper link, 25 x 6 mm aluminum bar",
+   "group": "Pendulum",
+   "note": "250 mm hinge to hinge",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p046",
+   "name": "Upper mass, steel disc 50 x 22 (~0.34 kg)",
+   "group": "Pendulum",
+   "note": "",
+   "color": [
+    0.8,
+    0.62,
+    0.25,
+    1
+   ]
+  },
+  {
+   "id": "p047",
+   "name": "Elbow shaft 6 mm + bearing",
+   "group": "Pendulum",
+   "note": "",
+   "color": [
+    0.55,
+    0.57,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p048",
+   "name": "Lower link, 20 x 6 mm aluminum bar",
+   "group": "Pendulum",
+   "note": "200 mm hinge to mass",
+   "color": [
+    0.75,
+    0.77,
+    0.8,
+    1
+   ]
+  },
+  {
+   "id": "p049",
+   "name": "Lower mass, steel disc 45 x 20 (~0.25 kg)",
+   "group": "Pendulum",
+   "note": "",
+   "color": [
+    0.8,
+    0.62,
+    0.25,
+    1
+   ]
+  },
+  {
+   "id": "p050",
+   "name": "Diametric magnet (hinge 2)",
+   "group": "Sensors",
+   "note": "",
+   "color": [
+    0.7,
+    0.2,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p051",
+   "name": "AS5600 encoder, hinge 2 (on upper link)",
+   "group": "Sensors",
+   "note": "Lower-arm angle",
+   "color": [
+    0.1,
+    0.25,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p052",
+   "name": "Electronics enclosure (open top)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.3,
+    0.32,
+    0.36,
+    1
+   ]
+  },
+  {
+   "id": "p053",
+   "name": "Perfboard 220 x 75",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.1,
+    0.45,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p054",
+   "name": "Raspberry Pi Pico 2 #1 (logger)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.1,
+    0.5,
+    0.25,
+    1
+   ]
+  },
+  {
+   "id": "p055",
+   "name": "Raspberry Pi Pico 2 #2 (logger)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.1,
+    0.5,
+    0.25,
+    1
+   ]
+  },
+  {
+   "id": "p056",
+   "name": "INA228 power monitor #1 (harvester bus)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.7,
+    0.12,
+    0.12,
+    1
+   ]
+  },
+  {
+   "id": "p057",
+   "name": "INA228 power monitor #2 (controller supply)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.7,
+    0.12,
+    0.12,
+    1
+   ]
+  },
+  {
+   "id": "p058",
+   "name": "STM32 NUCLEO-L031K6 (controller)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.92,
+    0.9,
+    1
+   ]
+  },
+  {
+   "id": "p059",
+   "name": "DRV8874 H-bridge (active converter)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.1,
+    0.25,
+    0.6,
+    1
+   ]
+  },
+  {
+   "id": "p060",
+   "name": "Wirewound resistor 5 W #1 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p061",
+   "name": "Wirewound resistor 5 W #2 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p062",
+   "name": "Wirewound resistor 5 W #3 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p063",
+   "name": "Wirewound resistor 5 W #4 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p064",
+   "name": "Wirewound resistor 5 W #5 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p065",
+   "name": "Wirewound resistor 5 W #6 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p066",
+   "name": "Wirewound resistor 5 W #7 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p067",
+   "name": "Wirewound resistor 5 W #8 (load bank)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.92,
+    0.9,
+    0.82,
+    1
+   ]
+  },
+  {
+   "id": "p068",
+   "name": "Logic-level MOSFET #1",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p069",
+   "name": "Logic-level MOSFET #2",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p070",
+   "name": "Logic-level MOSFET #3",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p071",
+   "name": "Logic-level MOSFET #4",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p072",
+   "name": "Logic-level MOSFET #5",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p073",
+   "name": "Logic-level MOSFET #6",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p074",
+   "name": "Logic-level MOSFET #7",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p075",
+   "name": "Logic-level MOSFET #8",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p076",
+   "name": "Schottky diode #1 (bridge)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p077",
+   "name": "Schottky diode #2 (bridge)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p078",
+   "name": "Schottky diode #3 (bridge)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p079",
+   "name": "Schottky diode #4 (bridge)",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p080",
+   "name": "Supercapacitor 5 F #1",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.15,
+    0.3,
+    0.65,
+    1
+   ]
+  },
+  {
+   "id": "p081",
+   "name": "Supercapacitor 5 F #2",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.15,
+    0.3,
+    0.65,
+    1
+   ]
+  },
+  {
+   "id": "p082",
+   "name": "Fuse holder",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.18,
+    0.18,
+    0.2,
+    1
+   ]
+  },
+  {
+   "id": "p083",
+   "name": "Terminal block",
+   "group": "Electronics",
+   "note": "",
+   "color": [
+    0.12,
+    0.12,
+    0.14,
+    1
+   ]
+  },
+  {
+   "id": "p084",
+   "name": "TI BQ25570EVM (optional demo)",
+   "group": "Electronics",
+   "note": "Optional, stage C",
+   "color": [
+    0.7,
+    0.12,
+    0.12,
+    1
+   ]
+  },
+  {
+   "id": "p085",
+   "name": "Nordic PPK2 power profiler (bench meter)",
+   "group": "Electronics",
+   "note": "Measures controller power, uA to A",
+   "color": [
+    0.92,
+    0.92,
+    0.9,
+    1
+   ]
+  },
+  {
+   "id": "p086",
+   "name": "Emergency stop box",
+   "group": "Safety",
+   "note": "",
+   "color": [
+    0.95,
+    0.8,
+    0.1,
+    1
+   ]
+  },
+  {
+   "id": "p087",
+   "name": "E-stop mushroom button",
+   "group": "Safety",
+   "note": "",
+   "color": [
+    0.85,
+    0.1,
+    0.1,
+    1
+   ]
+  }
+ ]
+}
