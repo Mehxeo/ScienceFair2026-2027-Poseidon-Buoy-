@@ -2,7 +2,7 @@
 --quick: verification only (~5 min). Full run ~1 h on 2 CPU cores (Colab high-RAM CPU is fine).
 Each step writes to results/ and stops the pipeline if it fails."""
 import subprocess, sys, time
-steps = [["tests.py"], ["tests_ocean.py"], ["validate_rig.py", "--selftest"], ["field_analysis.py", "--selftest"], ["tests_switching.py"], ["tests_params.py"]]
+steps = [["tests.py"], ["tests_ocean.py"], ["validate_rig.py", "--selftest"], ["field_analysis.py", "--selftest"], ["tests_switching.py"], ["tests_params.py"], ["uncertainty.py", "--selftest"]]
 if "--quick" not in sys.argv:
     steps += [["ocean_campaign.py"], ["freq_response.py"], ["ocean_figures.py"], ["export_vis.py"], ["rig_replay.py"], ["buoy_design.py"], ["switching_campaign.py"], ["export_results.py"], ["science_review.py"], ["export_results.py"]]
 for s in steps:

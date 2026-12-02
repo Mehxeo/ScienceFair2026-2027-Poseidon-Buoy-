@@ -95,9 +95,11 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--test-seeds", type=int, default=3, help="number of locked test seeds per sea state")
     ap.add_argument("--T", type=float, default=T, help="seconds per run")
+    ap.add_argument("--dev-seeds", type=int, default=2, help="number of development (tuning) seeds per sea state")
     args = ap.parse_args()
     T = args.T
     TEST_SEEDS = list(range(901, 901 + args.test_seeds))
+    DEV_SEEDS = list(range(101, 101 + args.dev_seeds))
     t0 = time.time()
     states = [(h, t) for h in HS for t in TP if steep(h, t) <= MAX_STEEP]
     excluded = [(h, t) for h in HS for t in TP if steep(h, t) > MAX_STEEP]

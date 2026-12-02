@@ -41,6 +41,9 @@ def job(args):
 
 
 if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser(); ap.add_argument("--seeds", type=int, default=len(SEEDS))
+    SEEDS = list(range(11, 11 + ap.parse_args().seeds))
     with pool() as pl:
         runs = pl.map(job, [(l, s) for l in LEVELS for s in SEEDS])
     res = dict(R=R, band_hz=[0.3, 1.5], levels=LEVELS, seeds=SEEDS, by_level=[])

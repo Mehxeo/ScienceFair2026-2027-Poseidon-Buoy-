@@ -101,6 +101,9 @@ def run(args):
 
 
 if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser(); ap.add_argument("--seeds", type=int, default=len(SEEDS))
+    SEEDS = list(range(301, 301 + ap.parse_args().seeds))
     summary = []
     # lid check: lid must not change results where the plain BEM is clean (< 4 rad/s)
     d = DESIGNS[0]; mp = solve_mass(d)

@@ -1,7 +1,7 @@
 # AGENT BRIEF: Poseidon Control research assistant (for Claude Science or Claude Code)
 
 Read this whole file before doing anything. Re-read section 3 before every simulation run.
-Written Nov 28 2026 for code version v8. If the code and this file disagree, stop and tell the students.
+Written Nov 28 2026 for code version v8; updated Dec 1 for v9 (run_plan.py, uncertainty.py, FINAL_RUN_PLAN.md). If the code and this file disagree, stop and tell the students.
 
 ---
 
@@ -66,7 +66,7 @@ Key docs in this folder: `METHODS_OCEAN.md` (methods, assumptions, all verificat
      calm sea, JONSWAP height, time step, one-way coupling, energy audit double+single, compound-pendulum
      period, normal modes, inactive-time metric.
    - validate_rig.py --selftest (1), field_analysis.py --selftest (5), tests_switching.py (3),
-     tests_params.py (5).
+     tests_params.py (5), uncertainty.py --selftest (1). Total 42.
 4. If ANY check fails: stop. Do not run campaigns. Report the exact failing line, the package versions,
    and your best explanation. Do not "fix" a test by loosening its tolerance.
 5. Set the worker count: environment variable `POSEIDON_WORKERS` = number of CPU cores to use
@@ -109,7 +109,8 @@ Times are for 2 CPU cores; scale roughly with 1/cores. "Records" = sea states x 
 
 | Command | Answers | Expected output | Time (2 cores) |
 |---|---|---|---|
-| `python3 run_all.py --quick` | Is the code still correct? | 41 [PASS] | 5-10 min |
+| `python3 run_plan.py --stage pilot / final / smoke` | Runs a whole documented campaign with checks, archive, database and manifest (see FINAL_RUN_PLAN.md). Preferred way to run anything big. | results/run_manifest_<stage>.json | pilot ~1 h, final ~11 CPU-h |
+| `python3 run_all.py --quick` | Is the code still correct? | 42 [PASS] | 2-10 min |
 | `python3 ocean_campaign.py` | H1-H5 on 25 ocean sea states (35 minus 10 too steep), dev seeds 101-102, test 901-903, 300 s | results/ocean_pilot.json/.csv, ocean_raw_runs.json (50 dev + 75 test records) | ~10 min |
 | `python3 ocean_campaign.py --test-seeds 10 --T 600` | FINAL locked campaign. Run ONCE, only after the rig parameters are measured and the students say "final" | same files; 250 test records | ~2 h |
 | `python3 switching_campaign.py` | Does the switching interface beat both fixed interfaces? (controller 0.1/0.3/1 mW) | results/switching.json, switching_raw_runs.json, switching.png | ~8 min |
@@ -118,6 +119,7 @@ Times are for 2 CPU cores; scale roughly with 1/cores. "Records" = sea states x 
 | `python3 buoy_design.py` | Drum test buoy: mass, stability, periods, expected power | results/buoy_design.json/.png | ~15 min |
 | `python3 rig_replay.py` | Motor setpoints for the rig; which sea states fit | rig_setpoints/*.csv + summary.json | ~5 min |
 | `python3 ocean_figures.py` then `python3 export_vis.py` | Figures + judge visualizer from current results | results/*.png, visualizer/*.html | ~2 min |
+| `python3 uncertainty.py --draws 200` | Do H1-H4 survive measurement error in the hardware numbers? (dev seeds only) | results/uncertainty.json/.png | ~3.4 CPU-h |
 | `python3 science_review.py` + `python3 export_results.py` | Independent checks + the results database | results/database/* | <1 min |
 
 Notes:

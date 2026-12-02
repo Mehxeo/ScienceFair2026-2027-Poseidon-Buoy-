@@ -178,6 +178,16 @@ def field_sessions():
                                  "energy.ratio_meas_over_pred", "angles.meas_rms_deg", "angles.pred_rms_deg"])
 
 
+def uncertainty():
+    d = _load("results/uncertainty.json")
+    if not d:
+        return None
+    rows = [dict(statement=k, fraction_of_draws_true=v["fraction_of_draws_median_diff_positive"],
+                 median_diff_mW_p5=v["median_diff_mW_p5_p50_p95"][0], median_diff_mW_p50=v["median_diff_mW_p5_p50_p95"][1],
+                 median_diff_mW_p95=v["median_diff_mW_p5_p50_p95"][2], draws=d["draws"], label=d["label"]) for k, v in d["results"].items()]
+    return pd.DataFrame(rows)
+
+
 def rig_trials():
     p = R("results", "rig_trials_with_predictions.csv")
     if os.path.exists(p):
@@ -211,6 +221,8 @@ DICTIONARY = [
     ("buoy_design_states", "design", "", "index into buoy_designs (55-gal drum variants)"),
     ("field_sessions", "energy.ratio_meas_over_pred", "", "measured / model-predicted energy for the same measured motion (1 = perfect)"),
     ("rig_trials", "E_meas_J / E_sim_J", "J", "measured energy / simulated energy for each rig trial"),
+    ("uncertainty", "fraction_of_draws_true", "", "share of hardware-parameter draws (measurement error) in which the statement still holds; dev seeds only"),
+    ("uncertainty", "label", "", "MEASURED-UNCERTAINTY = sd from rig_params.json; ASSUMED-UNCERTAINTY = stated default sd used for some parameters"),
 ]
 
 
@@ -221,7 +233,7 @@ def build():
         "switching_states": switching_states(), "switching_runs": switching_runs(),
         "freq_response": freq_response(), "regime_runs": regime_runs(),
         "buoy_designs": des, "buoy_design_states": des_states, "rig_replay": rig_replay(),
-        "field_sessions": field_sessions(), "rig_trials": rig_trials(),
+        "field_sessions": field_sessions(), "rig_trials": rig_trials(), "uncertainty": uncertainty(),
     }
     tables = {k: v for k, v in tables.items() if v is not None}
     for k, v in tables.items():

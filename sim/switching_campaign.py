@@ -26,7 +26,7 @@ R, C = pick["double_vd0.5"], pick["double_eta0.85"]
 
 
 def job(args):
-    Hs, Tp, seed = args
+    Hs, Tp, seed, T = args
     bp = buoy_params(); p, _ = default_params()
     wc, a, ph = components(lambda w: jonswap(w, Hs, Tp), seed=seed)
     hm = hinge_motion(bp, wc, a, ph, T, DT)
@@ -43,9 +43,15 @@ def job(args):
 
 
 if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dev-seeds", type=int, default=2); ap.add_argument("--test-seeds", type=int, default=3)
+    ap.add_argument("--T", type=float, default=T)
+    a = ap.parse_args()
+    T = a.T; DEV = list(range(101, 101 + a.dev_seeds)); TEST = list(range(901, 901 + a.test_seeds))
     t0 = time.time()
     with pool() as pl:
-        runs = pl.map(job, [(h, t, s) for h, t in STATES for s in DEV + TEST], chunksize=1)
+        runs = pl.map(job, [(h, t, s, T) for h, t in STATES for s in DEV + TEST], chunksize=1)
     dev = [r for r in runs if r["seed"] in DEV]; test = [r for r in runs if r["seed"] in TEST]
     res = dict(settings=dict(R=R, c=C, eta=ETA, P_sleep_mW=P_SLEEP * 1e3, E_switch_uJ=E_SW * 1e6, tau_s=TAU, hysteresis=HYST,
                              min_dwell_s=DWELL, thresholds_V2=TH, dev_seeds=DEV, test_seeds=TEST, T=T), by_aux={})
